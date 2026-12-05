@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.1.0",
-  "sourceCommit": "e8b97797dc0d4f5c702cdc10d9ffb775d243244b",
+  "version": "1.1.1",
+  "sourceCommit": "d77645be16e0e73c8259716fffacd3cd192ec9c8",
   "excludedControlFiles": [
     ".nojekyll"
   ],
@@ -1422,14 +1422,14 @@
       "sha256": "abbf966ccd901e1ff323c7ad6c43cd2e725400adb6b60839aca5066c9ce5544a"
     },
     {
-      "path": "assets/index-BBa4RILP.js",
-      "bytes": 103398,
-      "sha256": "cf2c6f1d649384b04e8d5aeac63f4db5f3bd41530914073714f93edb66046b99"
+      "path": "assets/index-BZ4CAHw1.js",
+      "bytes": 103191,
+      "sha256": "2797e3145f3fd874f1a30f7de7384bf3708ecdde9665a3bd0150264097c616a3"
     },
     {
-      "path": "assets/index-DKOIhHdW.css",
-      "bytes": 134990,
-      "sha256": "515ceb49770515647e815a7e56040f06c23143841b48cf765b96aa09c2b34ae6"
+      "path": "assets/index-QLIVJH33.css",
+      "bytes": 134863,
+      "sha256": "04f7fbffd6ceeddf20a945bfca1c1ec75d10a5f5ba132184f41199c9da4616d1"
     },
     {
       "path": "assets/ivory-paper-DG8vY2Xl.webp",
@@ -2214,7 +2214,7 @@
     {
       "path": "index.html",
       "bytes": 575,
-      "sha256": "cf05d851846eecaddef93d001d40f1bde55295b5b6bd657f27031b42932e4aee"
+      "sha256": "63a3215a523f4cbac8c7332577450652a04ec3bdacd8b3e927bf863000108ecf"
     },
     {
       "path": "licenses/noto-sans-sc-OFL.txt",
@@ -2234,7 +2234,7 @@
     {
       "path": "release.json",
       "bytes": 323,
-      "sha256": "152cec63e6e74930803363f402f737ae8144422d54f10cf5ee9abe833a9ab991"
+      "sha256": "7ead5b2cc0f51ee370994d4425a93ae15a97286296f96ecf30e5ab5f1658e4af"
     },
     {
       "path": "stories.sqlite",
@@ -2244,7 +2244,7 @@
     {
       "path": "sw.js",
       "bytes": 14749,
-      "sha256": "180e3effc8f1efd1dd76e8c8e55303c6c037e68f67ae42db0e5388924e72496e"
+      "sha256": "a2b905ee713f0735a8686ef0437ecfb20c9e4de1c4b93ed86a92aa407e17a183"
     }
   ]
 }
