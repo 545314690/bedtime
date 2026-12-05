@@ -1,0 +1,37 @@
+{
+  "status": "local-only",
+  "classics": "Ten complete fixed historical source versions; complete faithful project Chinese translations, no abridgment or altered endings.",
+  "sources": {
+    "status": "full fixed English sources extracted; Chinese translations pending; not published",
+    "books": [
+      {
+        "ebook": 21,
+        "source": "https://www.gutenberg.org/ebooks/21",
+        "mirror": "https://github.com/GITenberg/Aesop-s-Fables--13-Translated-by-George-Fyler-Townsend_21",
+        "rawSha256": "09e745031fffd54d4f8ebeadf6e5f15b970d5cd3e1c3cd14e242a3f972155496",
+        "translator": "George Fyler Townsend, 1867"
+      },
+      {
+        "ebook": 27200,
+        "source": "https://www.gutenberg.org/ebooks/27200",
+        "mirror": "https://github.com/GITenberg/Fairy-Tales-of-Hans-Christian-Andersen_27200",
+        "rawSha256": "de8bce79dd37892c8ee09d64c1abc179403dd127ead3dfcdf24dd5365a483d7e",
+        "translator": "Historic English collection; translator not identified in the source file"
+      },
+      {
+        "ebook": 5314,
+        "source": "https://www.gutenberg.org/ebooks/5314",
+        "mirror": "https://github.com/GITenberg/Household-Tales-by-Brothers-Grimm_5314",
+        "rawSha256": "9d33b74d15860c25109606013b8af6089152c4cc0c5d4ac077a64d833878dba5",
+        "translator": "Margaret Hunt, 1884"
+      }
+    ],
+    "normalization": "English source text retained; narration chunks change whitespace only, with exact normalized concatenation equality for every story. No plot cuts, new morals, or changed endings.",
+    "classicCount": 40,
+    "englishWords": 15171,
+    "chunksPerLanguage": 459
+  },
+  "illustrations": "One individually directed watercolor scene per reading spread; prompts and source originals retained.",
+  "narration": "Local Qwen3 adult warm voice; natural-paragraph recordings, one continuous Chinese MP3 per book; exact final-track forced-aligned cues; synthetic adult voice.",
+  "originalHabits": "Three original project stories with user-requested Super Baby JoJo fictional character, newly generated 3D illustrations; not official episodes. Similar clean synthetic child narration, not JoJo actor; all narration generated locally."
+}
