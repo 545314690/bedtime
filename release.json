@@ -1,12 +1,12 @@
 {
   "product": "晚安故事绘本",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "sourceRepository": "545314690/qingyu",
-  "sourceCommit": "fc5527f0cdfabfc7b45fe8c0f78103e39fc2e3a7",
-  "sourceTag": "bedtime-web-v1.0.0",
+  "sourceCommit": "e8b97797dc0d4f5c702cdc10d9ffb775d243244b",
+  "sourceTag": "bedtime-web-v1.1.0",
   "url": "https://zm.ysaw.top/bedtime/",
-  "books": 13,
-  "spreads": 71,
+  "books": 22,
+  "spreads": 143,
   "language": "zh",
   "narration": "synthetic"
 }

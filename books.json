@@ -1,5 +1,3759 @@
 [
   {
+    "id": "jojo-wash-hands",
+    "title": {
+      "zh": "小手洗干净",
+      "en": ""
+    },
+    "kind": "habit",
+    "age": "3岁亲子共读",
+    "author": "本项目原创故事",
+    "source": "本项目原创稿",
+    "sourceWork": "原创习惯绘本（用户指定赳赳角色），非官方动画剧情",
+    "sourceTextSha256": "ff52dc369e0867e89f2c86528c8122b0ed7ba4fa5ca4e3239e24cadc531bad16",
+    "pages": [
+      {
+        "zh": "赳赳在院子里挖呀挖，小手上沾了泥。妈妈叫：“吃饭啦！”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/a0477297624f1acae7e72a196eb220d1eb2bfd04f0b343fb21241ccc7fdc6454.webp",
+          "bytes": 388990,
+          "sha256": "a0477297624f1acae7e72a196eb220d1eb2bfd04f0b343fb21241ccc7fdc6454",
+          "portrait": {
+            "url": "art/962eba11a248f4b30da224a4482965ddc4e289b28455d661f727292d5d5c73b9.webp",
+            "bytes": 343742,
+            "sha256": "962eba11a248f4b30da224a4482965ddc4e289b28455d661f727292d5d5c73b9"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳在院子里挖呀挖，小手上沾了泥。",
+            "start": 0,
+            "end": 4.05883
+          },
+          {
+            "text": "妈妈叫：“吃饭啦！”",
+            "start": 4.56618,
+            "end": 6.86879
+          }
+        ]
+      },
+      {
+        "zh": "桌上有他爱吃的小馒头。赳赳伸出手：“我来拿一个！”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/525b894095fd49dd1d802531a9cc262139706ec1069efc47e1452b8dbecf2a91.webp",
+          "bytes": 211968,
+          "sha256": "525b894095fd49dd1d802531a9cc262139706ec1069efc47e1452b8dbecf2a91",
+          "portrait": {
+            "url": "art/6a010ed02895dfb0b5a7ca0655472f9444f90bcdefb37485c2d51db8eb2c7bdd.webp",
+            "bytes": 252670,
+            "sha256": "6a010ed02895dfb0b5a7ca0655472f9444f90bcdefb37485c2d51db8eb2c7bdd"
+          }
+        },
+        "sentences": [
+          {
+            "text": "桌上有他爱吃的小馒头。",
+            "start": 7.41517,
+            "end": 9.21042
+          },
+          {
+            "text": "赳赳伸出手：“我来拿一个！”",
+            "start": 9.91291,
+            "end": 12.41065
+          }
+        ]
+      },
+      {
+        "zh": "妈妈轻轻提醒：“先看看小手。”赳赳翻过手掌：“呀，有泥！”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/f348e8d53466419bd152752c4b7f4888f01bc3a658a10d3be6dfb667c6cd1888.webp",
+          "bytes": 214370,
+          "sha256": "f348e8d53466419bd152752c4b7f4888f01bc3a658a10d3be6dfb667c6cd1888",
+          "portrait": {
+            "url": "art/7f6a31ab9c7b8f8379a18581a76f69572cbae320aa52186d78ffcd143367bbdb.webp",
+            "bytes": 241236,
+            "sha256": "7f6a31ab9c7b8f8379a18581a76f69572cbae320aa52186d78ffcd143367bbdb"
+          }
+        },
+        "sentences": [
+          {
+            "text": "妈妈轻轻提醒：“先看看小手。”",
+            "start": 13.07411,
+            "end": 15.61088
+          },
+          {
+            "text": "赳赳翻过手掌：“呀，有泥！”",
+            "start": 16.70364,
+            "end": 19.5136
+          }
+        ]
+      },
+      {
+        "zh": "赳赳站上小踏凳。妈妈帮他开水。他把小手打湿，抹上香皂。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/48570e238ef5face8b333ea4c869be7f24b3064b4e2d1db5a68ae60dd686797e.webp",
+          "bytes": 165260,
+          "sha256": "48570e238ef5face8b333ea4c869be7f24b3064b4e2d1db5a68ae60dd686797e",
+          "portrait": {
+            "url": "art/c0e56005d2ee5afa116e2fd90143b91744db13a4da9055f08306fe605faa8988.webp",
+            "bytes": 199052,
+            "sha256": "c0e56005d2ee5afa116e2fd90143b91744db13a4da9055f08306fe605faa8988"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳站上小踏凳。",
+            "start": 20.29414,
+            "end": 21.46495
+          },
+          {
+            "text": "妈妈帮他开水。",
+            "start": 22.08939,
+            "end": 23.49437
+          },
+          {
+            "text": "他把小手打湿，抹上香皂。",
+            "start": 24.15783,
+            "end": 26.88973
+          }
+        ]
+      },
+      {
+        "zh": "“搓搓手心，搓搓手背。”赳赳搓呀搓，白泡泡跑出来啦！",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/42d7ab402d338e51eccec9c1affe8267301e1582541b0fc3550908cde5e1d294.webp",
+          "bytes": 165918,
+          "sha256": "42d7ab402d338e51eccec9c1affe8267301e1582541b0fc3550908cde5e1d294",
+          "portrait": {
+            "url": "art/03ca413caaefa205b079e709ed74065f49401463ff9fee5fb0c415f48f9ff5e2.webp",
+            "bytes": 201032,
+            "sha256": "03ca413caaefa205b079e709ed74065f49401463ff9fee5fb0c415f48f9ff5e2"
+          }
+        },
+        "sentences": [
+          {
+            "text": "“搓搓手心，搓搓手背。”",
+            "start": 27.5532,
+            "end": 29.46553
+          },
+          {
+            "text": "赳赳搓呀搓，白泡泡跑出来啦！",
+            "start": 30.55829,
+            "end": 33.32922
+          }
+        ]
+      },
+      {
+        "zh": "手指缝也搓一搓。水哗哗，把泡泡和泥冲走了。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/ec65aa6fc917d0cef33984e595c77bc3a848ad51275013baf926ab1c51634220.webp",
+          "bytes": 168742,
+          "sha256": "ec65aa6fc917d0cef33984e595c77bc3a848ad51275013baf926ab1c51634220",
+          "portrait": {
+            "url": "art/fab29caa6e485bbadc5170a63165271a2a9a4b1dc2c21112cdb64db7d1eb4b7e.webp",
+            "bytes": 195662,
+            "sha256": "fab29caa6e485bbadc5170a63165271a2a9a4b1dc2c21112cdb64db7d1eb4b7e"
+          }
+        },
+        "sentences": [
+          {
+            "text": "手指缝也搓一搓。",
+            "start": 34.18782,
+            "end": 35.43669
+          },
+          {
+            "text": "水哗哗，把泡泡和泥冲走了。",
+            "start": 35.94404,
+            "end": 38.83205
+          }
+        ]
+      },
+      {
+        "zh": "妈妈关好水。赳赳拿起小毛巾，擦擦手心，擦擦手背。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/15950d185d3f3e2828888d132442fa62fe6f20676481e408231a5acbc038e9c9.webp",
+          "bytes": 172518,
+          "sha256": "15950d185d3f3e2828888d132442fa62fe6f20676481e408231a5acbc038e9c9",
+          "portrait": {
+            "url": "art/5feea043b0b3a6d7815a6200050cad9be8b46c6bc2467d185da7feac280a37a1.webp",
+            "bytes": 185342,
+            "sha256": "5feea043b0b3a6d7815a6200050cad9be8b46c6bc2467d185da7feac280a37a1"
+          }
+        },
+        "sentences": [
+          {
+            "text": "妈妈关好水。",
+            "start": 39.96384,
+            "end": 41.0566
+          },
+          {
+            "text": "赳赳拿起小毛巾，擦擦手心，擦擦手背。",
+            "start": 41.56396,
+            "end": 45.54473
+          }
+        ]
+      },
+      {
+        "zh": "小手干干净净。赳赳坐到桌前：“现在可以吃馒头啦！”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/6220f88a33c873e8e4be53337ab3f9ee2f9ac373f84aa6850938a50bf244c930.webp",
+          "bytes": 191740,
+          "sha256": "6220f88a33c873e8e4be53337ab3f9ee2f9ac373f84aa6850938a50bf244c930",
+          "portrait": {
+            "url": "art/52141a6195ac5955fb6412cc22527d1eb4d1a0bcb1205244976d8821ee9612c2.webp",
+            "bytes": 234338,
+            "sha256": "52141a6195ac5955fb6412cc22527d1eb4d1a0bcb1205244976d8821ee9612c2"
+          }
+        },
+        "sentences": [
+          {
+            "text": "小手干干净净。",
+            "start": 46.98874,
+            "end": 48.15955
+          },
+          {
+            "text": "赳赳坐到桌前：“现在可以吃馒头啦！”",
+            "start": 48.78399,
+            "end": 52.60865
+          }
+        ]
+      }
+    ],
+    "audio": {
+      "zh": [
+        {
+          "url": "audio/2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105.mp3",
+          "bytes": 843693,
+          "sha256": "2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105",
+          "page": 0,
+          "start": 0.0,
+          "end": 7.29517,
+          "text": "赳赳在院子里挖呀挖，小手上沾了泥。妈妈叫：“吃饭啦！”",
+          "duration": 7.29517
+        },
+        {
+          "url": "audio/2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105.mp3",
+          "bytes": 843693,
+          "sha256": "2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105",
+          "page": 1,
+          "start": 7.29517,
+          "end": 12.95411,
+          "text": "桌上有他爱吃的小馒头。赳赳伸出手：“我来拿一个！”",
+          "duration": 5.65894
+        },
+        {
+          "url": "audio/2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105.mp3",
+          "bytes": 843693,
+          "sha256": "2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105",
+          "page": 2,
+          "start": 12.95411,
+          "end": 20.174139999999998,
+          "text": "妈妈轻轻提醒：“先看看小手。”赳赳翻过手掌：“呀，有泥！”",
+          "duration": 7.220029999999998
+        },
+        {
+          "url": "audio/2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105.mp3",
+          "bytes": 843693,
+          "sha256": "2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105",
+          "page": 3,
+          "start": 20.174139999999998,
+          "end": 27.4332,
+          "text": "赳赳站上小踏凳。妈妈帮他开水。他把小手打湿，抹上香皂。",
+          "duration": 7.259060000000002
+        },
+        {
+          "url": "audio/2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105.mp3",
+          "bytes": 843693,
+          "sha256": "2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105",
+          "page": 4,
+          "start": 27.4332,
+          "end": 34.067820000000005,
+          "text": "“搓搓手心，搓搓手背。”赳赳搓呀搓，白泡泡跑出来啦！",
+          "duration": 6.634620000000005
+        },
+        {
+          "url": "audio/2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105.mp3",
+          "bytes": 843693,
+          "sha256": "2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105",
+          "page": 5,
+          "start": 34.067820000000005,
+          "end": 39.84384,
+          "text": "手指缝也搓一搓。水哗哗，把泡泡和泥冲走了。",
+          "duration": 5.7760199999999955
+        },
+        {
+          "url": "audio/2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105.mp3",
+          "bytes": 843693,
+          "sha256": "2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105",
+          "page": 6,
+          "start": 39.84384,
+          "end": 46.86874,
+          "text": "妈妈关好水。赳赳拿起小毛巾，擦擦手心，擦擦手背。",
+          "duration": 7.024900000000002
+        },
+        {
+          "url": "audio/2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105.mp3",
+          "bytes": 843693,
+          "sha256": "2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105",
+          "page": 7,
+          "start": 46.86874,
+          "end": 52.639875,
+          "text": "小手干干净净。赳赳坐到桌前：“现在可以吃馒头啦！”",
+          "duration": 5.771135000000001
+        }
+      ],
+      "en": []
+    },
+    "narration": {
+      "zh": {
+        "trackSha256": "2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105",
+        "duration": 52.639875,
+        "sampleRate": 24000,
+        "pages": [
+          {
+            "page": 0,
+            "start": 0.0,
+            "end": 7.29517,
+            "text": "赳赳在院子里挖呀挖，小手上沾了泥。妈妈叫：“吃饭啦！”"
+          },
+          {
+            "page": 1,
+            "start": 7.29517,
+            "end": 12.95411,
+            "text": "桌上有他爱吃的小馒头。赳赳伸出手：“我来拿一个！”"
+          },
+          {
+            "page": 2,
+            "start": 12.95411,
+            "end": 20.174139999999998,
+            "text": "妈妈轻轻提醒：“先看看小手。”赳赳翻过手掌：“呀，有泥！”"
+          },
+          {
+            "page": 3,
+            "start": 20.174139999999998,
+            "end": 27.4332,
+            "text": "赳赳站上小踏凳。妈妈帮他开水。他把小手打湿，抹上香皂。"
+          },
+          {
+            "page": 4,
+            "start": 27.4332,
+            "end": 34.067820000000005,
+            "text": "“搓搓手心，搓搓手背。”赳赳搓呀搓，白泡泡跑出来啦！"
+          },
+          {
+            "page": 5,
+            "start": 34.067820000000005,
+            "end": 39.84384,
+            "text": "手指缝也搓一搓。水哗哗，把泡泡和泥冲走了。"
+          },
+          {
+            "page": 6,
+            "start": 39.84384,
+            "end": 46.86874,
+            "text": "妈妈关好水。赳赳拿起小毛巾，擦擦手心，擦擦手背。"
+          },
+          {
+            "page": 7,
+            "start": 46.86874,
+            "end": 52.639875,
+            "text": "小手干干净净。赳赳坐到桌前：“现在可以吃馒头啦！”"
+          }
+        ],
+        "timingMethod": "One full-book generation; final PCM text-forced sentence alignment, unchanged continuous playback source"
+      }
+    },
+    "track": {
+      "url": "audio/2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105.mp3",
+      "bytes": 843693,
+      "sha256": "2d7e50021d691c978efaa09aa36b0debf1938d95667a443d31fc3526be864105",
+      "duration": 52.639875,
+      "sampleRate": 24000
+    },
+    "voice": {
+      "id": "zh-child-clean",
+      "name": "清亮童声",
+      "synthetic": true,
+      "characterImpersonation": false,
+      "localOnly": true
+    },
+    "production": {
+      "wholeBookSingleGeneration": true,
+      "originalRecordings": 1,
+      "noSentenceSplicing": true,
+      "themeNumber": 1,
+      "cast": [
+        "jojo",
+        "mother"
+      ]
+    },
+    "cover": {
+      "url": "covers/e0a698d7b3783904023f1d271ee7990417e0a3e1f1efe30662da864476064493.webp",
+      "bytes": 170920,
+      "sha256": "e0a698d7b3783904023f1d271ee7990417e0a3e1f1efe30662da864476064493"
+    },
+    "art": {
+      "url": "art/a0477297624f1acae7e72a196eb220d1eb2bfd04f0b343fb21241ccc7fdc6454.webp",
+      "bytes": 388990,
+      "sha256": "a0477297624f1acae7e72a196eb220d1eb2bfd04f0b343fb21241ccc7fdc6454",
+      "portrait": {
+        "url": "art/962eba11a248f4b30da224a4482965ddc4e289b28455d661f727292d5d5c73b9.webp",
+        "bytes": 343742,
+        "sha256": "962eba11a248f4b30da224a4482965ddc4e289b28455d661f727292d5d5c73b9"
+      }
+    }
+  },
+  {
+    "id": "jojo-spoon",
+    "title": {
+      "zh": "我自己舀一口",
+      "en": ""
+    },
+    "kind": "habit",
+    "age": "3岁亲子共读",
+    "author": "本项目原创故事",
+    "source": "本项目原创稿",
+    "sourceWork": "原创习惯绘本（用户指定赳赳角色），非官方动画剧情",
+    "sourceTextSha256": "1fa0b229fb3daca95ac8afabb1beb00ce41d3febd89c23bdf1a1cf4f36174e18",
+    "pages": [
+      {
+        "zh": "小碗里，软软的米饭冒着香气。赳赳张开嘴：“妈妈喂！”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/fc2a487508a653009ca2b5ee3f5b9ac450854c0b6939380d56a0262938e1bffc.webp",
+          "bytes": 198336,
+          "sha256": "fc2a487508a653009ca2b5ee3f5b9ac450854c0b6939380d56a0262938e1bffc",
+          "portrait": {
+            "url": "art/d9ded6471853232f27e70ab693656fd5287efb66d6d0f69ad76adb9967ff619c.webp",
+            "bytes": 222896,
+            "sha256": "d9ded6471853232f27e70ab693656fd5287efb66d6d0f69ad76adb9967ff619c"
+          }
+        },
+        "sentences": [
+          {
+            "text": "小碗里，软软的米饭冒着香气。",
+            "start": 0,
+            "end": 3.44696
+          },
+          {
+            "text": "赳赳张开嘴：“妈妈喂！”",
+            "start": 3.92367,
+            "end": 6.49056
+          }
+        ]
+      },
+      {
+        "zh": "妈妈把小勺放到他手里：“你来舀一口，我在这里。”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/433cbea44ece4ab5dc90bfd58eeaed3c90d96ba9dafe0d5d7cf0f5416506be10.webp",
+          "bytes": 203362,
+          "sha256": "433cbea44ece4ab5dc90bfd58eeaed3c90d96ba9dafe0d5d7cf0f5416506be10",
+          "portrait": {
+            "url": "art/a6c08a6c8aac7a5f3654d2cf95e0a83731ee807414399ad23ce3d73327073ae5.webp",
+            "bytes": 233256,
+            "sha256": "a6c08a6c8aac7a5f3654d2cf95e0a83731ee807414399ad23ce3d73327073ae5"
+          }
+        },
+        "sentences": [
+          {
+            "text": "妈妈把小勺放到他手里：“你来舀一口，我在这里。”",
+            "start": 7.18728,
+            "end": 11.91769
+          }
+        ]
+      },
+      {
+        "zh": "赳赳舀了满满一勺。小手一晃，米饭掉回了碗里。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/fe94d5f4abbdcacbe4cabc88dee7a87371a1ddbb1416f2302a0e429f99b32f21.webp",
+          "bytes": 205214,
+          "sha256": "fe94d5f4abbdcacbe4cabc88dee7a87371a1ddbb1416f2302a0e429f99b32f21",
+          "portrait": {
+            "url": "art/bea854529870b71204252899d9606cd8e96b6853571d83bb2e2615d1e2a8de22.webp",
+            "bytes": 263582,
+            "sha256": "bea854529870b71204252899d9606cd8e96b6853571d83bb2e2615d1e2a8de22"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳舀了满满一勺。",
+            "start": 12.76109,
+            "end": 14.11788
+          },
+          {
+            "text": "小手一晃，米饭掉回了碗里。",
+            "start": 14.70459,
+            "end": 17.4915
+          }
+        ]
+      },
+      {
+        "zh": "妈妈指指小勺：“少舀一点，试试看。”赳赳把小勺放回碗里。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/bff423f1a9882906664a17279775a075002265cac3844374078d5d32e7f144b7.webp",
+          "bytes": 214058,
+          "sha256": "bff423f1a9882906664a17279775a075002265cac3844374078d5d32e7f144b7",
+          "portrait": {
+            "url": "art/25dd3e2d142f65e16105449e8830942431f525bfbe14fa98b4790d275b5cc348.webp",
+            "bytes": 234806,
+            "sha256": "25dd3e2d142f65e16105449e8830942431f525bfbe14fa98b4790d275b5cc348"
+          }
+        },
+        "sentences": [
+          {
+            "text": "妈妈指指小勺：“少舀一点，试试看。”",
+            "start": 18.15155,
+            "end": 21.12181
+          },
+          {
+            "text": "赳赳把小勺放回碗里。",
+            "start": 21.7452,
+            "end": 23.43201
+          }
+        ]
+      },
+      {
+        "zh": "赳赳舀起一点米饭。小勺慢慢走，走到嘴边。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/3e742bd4de012c5bb0a460659c482c90da6f0e581562968a735038725b72368d.webp",
+          "bytes": 188642,
+          "sha256": "3e742bd4de012c5bb0a460659c482c90da6f0e581562968a735038725b72368d",
+          "portrait": {
+            "url": "art/49e96d7f1955d0386ba16cbbe45a450e3a8cd38023721c8656946d0d71aca259.webp",
+            "bytes": 218580,
+            "sha256": "49e96d7f1955d0386ba16cbbe45a450e3a8cd38023721c8656946d0d71aca259"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳舀起一点米饭。",
+            "start": 25.00881,
+            "end": 26.36559
+          },
+          {
+            "text": "小勺慢慢走，走到嘴边。",
+            "start": 26.91564,
+            "end": 29.6292
+          }
+        ]
+      },
+      {
+        "zh": "啊呜！米饭进嘴啦。赳赳拿出小勺，嚼一嚼。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/a199b71001b85a5e19a285b918942e0abc7e7cd168cc86cb9162f1ea02ed1418.webp",
+          "bytes": 181292,
+          "sha256": "a199b71001b85a5e19a285b918942e0abc7e7cd168cc86cb9162f1ea02ed1418",
+          "portrait": {
+            "url": "art/a85f5da1de7ed853756175ce993f3672377feabe92ac8c9ef561a9091450a3c1.webp",
+            "bytes": 242320,
+            "sha256": "a85f5da1de7ed853756175ce993f3672377feabe92ac8c9ef561a9091450a3c1"
+          }
+        },
+        "sentences": [
+          {
+            "text": "啊呜！",
+            "start": 30.69263,
+            "end": 30.94932
+          },
+          {
+            "text": "米饭进嘴啦。",
+            "start": 31.53603,
+            "end": 32.78281
+          },
+          {
+            "text": "赳赳拿出小勺，嚼一嚼。",
+            "start": 33.18618,
+            "end": 35.67972
+          }
+        ]
+      },
+      {
+        "zh": "“我还要一口！”赳赳又舀了一点。妈妈笑着陪他吃。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/e49b5dd622ecdfe3903b366b925efb9feaae512c33146a2a733fc954c5121cc4.webp",
+          "bytes": 204458,
+          "sha256": "e49b5dd622ecdfe3903b366b925efb9feaae512c33146a2a733fc954c5121cc4",
+          "portrait": {
+            "url": "art/2c665bcca5b23bb743cc88e7f3ff82c58e38e6646550c7111aedfbd6cf09933b.webp",
+            "bytes": 240538,
+            "sha256": "2c665bcca5b23bb743cc88e7f3ff82c58e38e6646550c7111aedfbd6cf09933b"
+          }
+        },
+        "sentences": [
+          {
+            "text": "“我还要一口！”",
+            "start": 36.52313,
+            "end": 37.47654
+          },
+          {
+            "text": "赳赳又舀了一点。",
+            "start": 38.1366,
+            "end": 39.12668
+          },
+          {
+            "text": "妈妈笑着陪他吃。",
+            "start": 39.60339,
+            "end": 41.07018
+          }
+        ]
+      },
+      {
+        "zh": "一口，又一口。赳赳握着小勺说：“我会自己舀啦！”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/05b82962edea40fbb938b879d839766f3b85c5031209e707baab798eaf256cd1.webp",
+          "bytes": 197006,
+          "sha256": "05b82962edea40fbb938b879d839766f3b85c5031209e707baab798eaf256cd1",
+          "portrait": {
+            "url": "art/43f5509cc3822d11f1dfb5018422d4e7698c102e7bea7dcd7bf7d1b0ab94fc2b.webp",
+            "bytes": 247690,
+            "sha256": "43f5509cc3822d11f1dfb5018422d4e7698c102e7bea7dcd7bf7d1b0ab94fc2b"
+          }
+        },
+        "sentences": [
+          {
+            "text": "一口，又一口。",
+            "start": 42.97701,
+            "end": 43.78375
+          },
+          {
+            "text": "赳赳握着小勺说：“我会自己舀啦！”",
+            "start": 45.10386,
+            "end": 49.46757
+          }
+        ]
+      }
+    ],
+    "audio": {
+      "zh": [
+        {
+          "url": "audio/0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7.mp3",
+          "bytes": 793389,
+          "sha256": "0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7",
+          "page": 0,
+          "start": 0.0,
+          "end": 7.06728,
+          "text": "小碗里，软软的米饭冒着香气。赳赳张开嘴：“妈妈喂！”",
+          "duration": 7.06728
+        },
+        {
+          "url": "audio/0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7.mp3",
+          "bytes": 793389,
+          "sha256": "0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7",
+          "page": 1,
+          "start": 7.06728,
+          "end": 12.64109,
+          "text": "妈妈把小勺放到他手里：“你来舀一口，我在这里。”",
+          "duration": 5.57381
+        },
+        {
+          "url": "audio/0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7.mp3",
+          "bytes": 793389,
+          "sha256": "0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7",
+          "page": 2,
+          "start": 12.64109,
+          "end": 18.03155,
+          "text": "赳赳舀了满满一勺。小手一晃，米饭掉回了碗里。",
+          "duration": 5.390459999999999
+        },
+        {
+          "url": "audio/0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7.mp3",
+          "bytes": 793389,
+          "sha256": "0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7",
+          "page": 3,
+          "start": 18.03155,
+          "end": 24.88881,
+          "text": "妈妈指指小勺：“少舀一点，试试看。”赳赳把小勺放回碗里。",
+          "duration": 6.85726
+        },
+        {
+          "url": "audio/0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7.mp3",
+          "bytes": 793389,
+          "sha256": "0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7",
+          "page": 4,
+          "start": 24.88881,
+          "end": 30.57263,
+          "text": "赳赳舀起一点米饭。小勺慢慢走，走到嘴边。",
+          "duration": 5.683820000000001
+        },
+        {
+          "url": "audio/0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7.mp3",
+          "bytes": 793389,
+          "sha256": "0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7",
+          "page": 5,
+          "start": 30.57263,
+          "end": 36.403130000000004,
+          "text": "啊呜！米饭进嘴啦。赳赳拿出小勺，嚼一嚼。",
+          "duration": 5.830500000000004
+        },
+        {
+          "url": "audio/0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7.mp3",
+          "bytes": 793389,
+          "sha256": "0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7",
+          "page": 6,
+          "start": 36.403130000000004,
+          "end": 42.85701,
+          "text": "“我还要一口！”赳赳又舀了一点。妈妈笑着陪他吃。",
+          "duration": 6.453879999999998
+        },
+        {
+          "url": "audio/0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7.mp3",
+          "bytes": 793389,
+          "sha256": "0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7",
+          "page": 7,
+          "start": 42.85701,
+          "end": 49.511,
+          "text": "一口，又一口。赳赳握着小勺说：“我会自己舀啦！”",
+          "duration": 6.65399
+        }
+      ],
+      "en": []
+    },
+    "narration": {
+      "zh": {
+        "trackSha256": "0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7",
+        "duration": 49.511,
+        "sampleRate": 24000,
+        "pages": [
+          {
+            "page": 0,
+            "start": 0.0,
+            "end": 7.06728,
+            "text": "小碗里，软软的米饭冒着香气。赳赳张开嘴：“妈妈喂！”"
+          },
+          {
+            "page": 1,
+            "start": 7.06728,
+            "end": 12.64109,
+            "text": "妈妈把小勺放到他手里：“你来舀一口，我在这里。”"
+          },
+          {
+            "page": 2,
+            "start": 12.64109,
+            "end": 18.03155,
+            "text": "赳赳舀了满满一勺。小手一晃，米饭掉回了碗里。"
+          },
+          {
+            "page": 3,
+            "start": 18.03155,
+            "end": 24.88881,
+            "text": "妈妈指指小勺：“少舀一点，试试看。”赳赳把小勺放回碗里。"
+          },
+          {
+            "page": 4,
+            "start": 24.88881,
+            "end": 30.57263,
+            "text": "赳赳舀起一点米饭。小勺慢慢走，走到嘴边。"
+          },
+          {
+            "page": 5,
+            "start": 30.57263,
+            "end": 36.403130000000004,
+            "text": "啊呜！米饭进嘴啦。赳赳拿出小勺，嚼一嚼。"
+          },
+          {
+            "page": 6,
+            "start": 36.403130000000004,
+            "end": 42.85701,
+            "text": "“我还要一口！”赳赳又舀了一点。妈妈笑着陪他吃。"
+          },
+          {
+            "page": 7,
+            "start": 42.85701,
+            "end": 49.511,
+            "text": "一口，又一口。赳赳握着小勺说：“我会自己舀啦！”"
+          }
+        ],
+        "timingMethod": "One full-book generation; final PCM text-forced sentence alignment, unchanged continuous playback source"
+      }
+    },
+    "track": {
+      "url": "audio/0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7.mp3",
+      "bytes": 793389,
+      "sha256": "0ae47a17fda76297b8370bfd0cdde8035810d5e2d6cd265ca9d159a1275fd3f7",
+      "duration": 49.511,
+      "sampleRate": 24000
+    },
+    "voice": {
+      "id": "zh-child-clean",
+      "name": "清亮童声",
+      "synthetic": true,
+      "characterImpersonation": false,
+      "localOnly": true
+    },
+    "production": {
+      "wholeBookSingleGeneration": true,
+      "originalRecordings": 1,
+      "noSentenceSplicing": true,
+      "themeNumber": 2,
+      "cast": [
+        "jojo",
+        "mother"
+      ]
+    },
+    "cover": {
+      "url": "covers/2dea150617b3572f162cbc24dcb54818a70fcceb3a19737d9276bf04541bf6e5.webp",
+      "bytes": 185006,
+      "sha256": "2dea150617b3572f162cbc24dcb54818a70fcceb3a19737d9276bf04541bf6e5"
+    },
+    "art": {
+      "url": "art/fc2a487508a653009ca2b5ee3f5b9ac450854c0b6939380d56a0262938e1bffc.webp",
+      "bytes": 198336,
+      "sha256": "fc2a487508a653009ca2b5ee3f5b9ac450854c0b6939380d56a0262938e1bffc",
+      "portrait": {
+        "url": "art/d9ded6471853232f27e70ab693656fd5287efb66d6d0f69ad76adb9967ff619c.webp",
+        "bytes": 222896,
+        "sha256": "d9ded6471853232f27e70ab693656fd5287efb66d6d0f69ad76adb9967ff619c"
+      }
+    }
+  },
+  {
+    "id": "jojo-sit-meal",
+    "title": {
+      "zh": "小汽车等一等",
+      "en": ""
+    },
+    "kind": "habit",
+    "age": "3岁亲子共读",
+    "author": "本项目原创故事",
+    "source": "本项目原创稿",
+    "sourceWork": "原创习惯绘本（用户指定赳赳角色），非官方动画剧情",
+    "sourceTextSha256": "33397196387bec32be5c85835db4d30cc19176e18ced6387d0391e8e5069eba3",
+    "pages": [
+      {
+        "zh": "“吃饭啦！”赳赳拿着小红车，跑到餐桌旁：“嘀嘀，开饭！”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/cae3ddf3732321cfaabb1ac1693dde09660213192195939cd9a25b31cdcb7535.webp",
+          "bytes": 198734,
+          "sha256": "cae3ddf3732321cfaabb1ac1693dde09660213192195939cd9a25b31cdcb7535",
+          "portrait": {
+            "url": "art/98603445eb7e08576e99a737a33cb83754bbce758c53e455c9ac3162c72bf8a8.webp",
+            "bytes": 229910,
+            "sha256": "98603445eb7e08576e99a737a33cb83754bbce758c53e455c9ac3162c72bf8a8"
+          }
+        },
+        "sentences": [
+          {
+            "text": "“吃饭啦！”",
+            "start": 0.35841,
+            "end": 1.11107
+          },
+          {
+            "text": "赳赳拿着小红车，跑到餐桌旁：“嘀嘀，开饭！”",
+            "start": 1.97125,
+            "end": 5.84206
+          }
+        ]
+      },
+      {
+        "zh": "他刚坐下，就想带小车去兜一圈。小脚又伸到了椅子边。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/779dc81f91b987b95ca9fe7527c2195dbc46ada32773eedc5e2b399a826b20ab.webp",
+          "bytes": 212024,
+          "sha256": "779dc81f91b987b95ca9fe7527c2195dbc46ada32773eedc5e2b399a826b20ab",
+          "portrait": {
+            "url": "art/a1b47e234e1fa6dfc39cfa9e003e1c5c46c5cc972e0151a79cd6da587a70d90c.webp",
+            "bytes": 227882,
+            "sha256": "a1b47e234e1fa6dfc39cfa9e003e1c5c46c5cc972e0151a79cd6da587a70d90c"
+          }
+        },
+        "sentences": [
+          {
+            "text": "他刚坐下，就想带小车去兜一圈。",
+            "start": 6.45135,
+            "end": 9.28278
+          },
+          {
+            "text": "小脚又伸到了椅子边。",
+            "start": 10.07128,
+            "end": 12.22173
+          }
+        ]
+      },
+      {
+        "zh": "爸爸说：“吃饭要坐好。小车先停一停，等你吃完再开。”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/00a528b5bc3482cf7176bc0ba142fd6a12ff0ee9e0e1956b6fab7f46ff496bbe.webp",
+          "bytes": 210916,
+          "sha256": "00a528b5bc3482cf7176bc0ba142fd6a12ff0ee9e0e1956b6fab7f46ff496bbe",
+          "portrait": {
+            "url": "art/1d30583b5ca75cd103bbebde53b5cd38c1c6df17d9bfa5a04f7553ac914c11cf.webp",
+            "bytes": 244392,
+            "sha256": "1d30583b5ca75cd103bbebde53b5cd38c1c6df17d9bfa5a04f7553ac914c11cf"
+          }
+        },
+        "sentences": [
+          {
+            "text": "爸爸说：“吃饭要坐好。",
+            "start": 13.01023,
+            "end": 15.089
+          },
+          {
+            "text": "小车先停一停，等你吃完再开。”",
+            "start": 15.69829,
+            "end": 18.74476
+          }
+        ]
+      },
+      {
+        "zh": "赳赳看见旁边的小车位：“这里停！”他把红车放了进去。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/34f599b69907b8da21e71ab297ef980700778363168da0f9c188d1209bf4672b.webp",
+          "bytes": 194580,
+          "sha256": "34f599b69907b8da21e71ab297ef980700778363168da0f9c188d1209bf4672b",
+          "portrait": {
+            "url": "art/adefa73eef02e9831c78537e8778df799896e16b7cc62921ad7b89a920c42263.webp",
+            "bytes": 225636,
+            "sha256": "adefa73eef02e9831c78537e8778df799896e16b7cc62921ad7b89a920c42263"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳看见旁边的小车位：“这里停！”",
+            "start": 19.49742,
+            "end": 22.50805
+          },
+          {
+            "text": "他把红车放了进去。",
+            "start": 23.5116,
+            "end": 24.90939
+          }
+        ]
+      },
+      {
+        "zh": "小车停好了。赳赳坐回小椅子，小脚也放好了。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/38f44d79aa5635632554a2afa4dd3cbb66ea080705720396ffd9f1482bae32b5.webp",
+          "bytes": 193414,
+          "sha256": "38f44d79aa5635632554a2afa4dd3cbb66ea080705720396ffd9f1482bae32b5",
+          "portrait": {
+            "url": "art/385025749eada0ff7543f8b3194f60176286eb208e6b29d87c6ab49a17c6ea4a.webp",
+            "bytes": 224686,
+            "sha256": "385025749eada0ff7543f8b3194f60176286eb208e6b29d87c6ab49a17c6ea4a"
+          }
+        },
+        "sentences": [
+          {
+            "text": "小车停好了。",
+            "start": 26.09214,
+            "end": 26.88064
+          },
+          {
+            "text": "赳赳坐回小椅子，小脚也放好了。",
+            "start": 27.70498,
+            "end": 30.85897
+          }
+        ]
+      },
+      {
+        "zh": "他舀一口饭，嚼一嚼，咽下去。小车在旁边等着他。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/bbbf0f473e839ede740ec96c0698e41908ce961c8107eed68f6919e57b83b016.webp",
+          "bytes": 189240,
+          "sha256": "bbbf0f473e839ede740ec96c0698e41908ce961c8107eed68f6919e57b83b016",
+          "portrait": {
+            "url": "art/37084134a58de57c9afae0de66407963d1687bcf221ff7f694c72e5c629cb6b8.webp",
+            "bytes": 252870,
+            "sha256": "37084134a58de57c9afae0de66407963d1687bcf221ff7f694c72e5c629cb6b8"
+          }
+        },
+        "sentences": [
+          {
+            "text": "他舀一口饭，嚼一嚼，咽下去。",
+            "start": 31.5041,
+            "end": 34.15633
+          },
+          {
+            "text": "小车在旁边等着他。",
+            "start": 34.90899,
+            "end": 36.80855
+          }
+        ]
+      },
+      {
+        "zh": "吃好了，赳赳放下小勺：“爸爸，我吃好啦。”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/317199b1ea69cd3dd609fc911f1a584a6c153f583f99fef426759df817862751.webp",
+          "bytes": 211400,
+          "sha256": "317199b1ea69cd3dd609fc911f1a584a6c153f583f99fef426759df817862751",
+          "portrait": {
+            "url": "art/04e8796d2742586d63ee1b4e50371fbba18a2f92d921920625610fb9a670502d.webp",
+            "bytes": 248160,
+            "sha256": "04e8796d2742586d63ee1b4e50371fbba18a2f92d921920625610fb9a670502d"
+          }
+        },
+        "sentences": [
+          {
+            "text": "吃好了，赳赳放下小勺：“爸爸，我吃好啦。”",
+            "start": 37.41784,
+            "end": 41.57538
+          }
+        ]
+      },
+      {
+        "zh": "擦好嘴、下了椅子，赳赳来接小车：“嘀嘀！我们走吧！”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/663b60f70a9fdc9d5e2b6f4320f66c0d2ccfcbed4e3b1d59de09b84bd7cf4f96.webp",
+          "bytes": 214706,
+          "sha256": "663b60f70a9fdc9d5e2b6f4320f66c0d2ccfcbed4e3b1d59de09b84bd7cf4f96",
+          "portrait": {
+            "url": "art/34a46cb5c528197b74bd0c3654163559071c7981000fdcdf21af4e8f2f92a9d7.webp",
+            "bytes": 266280,
+            "sha256": "34a46cb5c528197b74bd0c3654163559071c7981000fdcdf21af4e8f2f92a9d7"
+          }
+        },
+        "sentences": [
+          {
+            "text": "擦好嘴、下了椅子，赳赳来接小车：“嘀嘀！",
+            "start": 42.22052,
+            "end": 47.48912
+          },
+          {
+            "text": "我们走吧！”",
+            "start": 47.84753,
+            "end": 48.13426
+          }
+        ]
+      }
+    ],
+    "audio": {
+      "zh": [
+        {
+          "url": "audio/571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a.mp3",
+          "bytes": 775725,
+          "sha256": "571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a",
+          "page": 0,
+          "start": 0.0,
+          "end": 6.33135,
+          "text": "“吃饭啦！”赳赳拿着小红车，跑到餐桌旁：“嘀嘀，开饭！”",
+          "duration": 6.33135
+        },
+        {
+          "url": "audio/571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a.mp3",
+          "bytes": 775725,
+          "sha256": "571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a",
+          "page": 1,
+          "start": 6.33135,
+          "end": 12.89023,
+          "text": "他刚坐下，就想带小车去兜一圈。小脚又伸到了椅子边。",
+          "duration": 6.558880000000001
+        },
+        {
+          "url": "audio/571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a.mp3",
+          "bytes": 775725,
+          "sha256": "571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a",
+          "page": 2,
+          "start": 12.89023,
+          "end": 19.37742,
+          "text": "爸爸说：“吃饭要坐好。小车先停一停，等你吃完再开。”",
+          "duration": 6.48719
+        },
+        {
+          "url": "audio/571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a.mp3",
+          "bytes": 775725,
+          "sha256": "571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a",
+          "page": 3,
+          "start": 19.37742,
+          "end": 25.97214,
+          "text": "赳赳看见旁边的小车位：“这里停！”他把红车放了进去。",
+          "duration": 6.594719999999999
+        },
+        {
+          "url": "audio/571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a.mp3",
+          "bytes": 775725,
+          "sha256": "571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a",
+          "page": 4,
+          "start": 25.97214,
+          "end": 31.3841,
+          "text": "小车停好了。赳赳坐回小椅子，小脚也放好了。",
+          "duration": 5.4119600000000005
+        },
+        {
+          "url": "audio/571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a.mp3",
+          "bytes": 775725,
+          "sha256": "571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a",
+          "page": 5,
+          "start": 31.3841,
+          "end": 37.29784,
+          "text": "他舀一口饭，嚼一嚼，咽下去。小车在旁边等着他。",
+          "duration": 5.913740000000001
+        },
+        {
+          "url": "audio/571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a.mp3",
+          "bytes": 775725,
+          "sha256": "571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a",
+          "page": 6,
+          "start": 37.29784,
+          "end": 42.10052,
+          "text": "吃好了，赳赳放下小勺：“爸爸，我吃好啦。”",
+          "duration": 4.802680000000002
+        },
+        {
+          "url": "audio/571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a.mp3",
+          "bytes": 775725,
+          "sha256": "571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a",
+          "page": 7,
+          "start": 42.10052,
+          "end": 48.393208333333334,
+          "text": "擦好嘴、下了椅子，赳赳来接小车：“嘀嘀！我们走吧！”",
+          "duration": 6.292688333333331
+        }
+      ],
+      "en": []
+    },
+    "narration": {
+      "zh": {
+        "trackSha256": "571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a",
+        "duration": 48.393208333333334,
+        "sampleRate": 24000,
+        "pages": [
+          {
+            "page": 0,
+            "start": 0.0,
+            "end": 6.33135,
+            "text": "“吃饭啦！”赳赳拿着小红车，跑到餐桌旁：“嘀嘀，开饭！”"
+          },
+          {
+            "page": 1,
+            "start": 6.33135,
+            "end": 12.89023,
+            "text": "他刚坐下，就想带小车去兜一圈。小脚又伸到了椅子边。"
+          },
+          {
+            "page": 2,
+            "start": 12.89023,
+            "end": 19.37742,
+            "text": "爸爸说：“吃饭要坐好。小车先停一停，等你吃完再开。”"
+          },
+          {
+            "page": 3,
+            "start": 19.37742,
+            "end": 25.97214,
+            "text": "赳赳看见旁边的小车位：“这里停！”他把红车放了进去。"
+          },
+          {
+            "page": 4,
+            "start": 25.97214,
+            "end": 31.3841,
+            "text": "小车停好了。赳赳坐回小椅子，小脚也放好了。"
+          },
+          {
+            "page": 5,
+            "start": 31.3841,
+            "end": 37.29784,
+            "text": "他舀一口饭，嚼一嚼，咽下去。小车在旁边等着他。"
+          },
+          {
+            "page": 6,
+            "start": 37.29784,
+            "end": 42.10052,
+            "text": "吃好了，赳赳放下小勺：“爸爸，我吃好啦。”"
+          },
+          {
+            "page": 7,
+            "start": 42.10052,
+            "end": 48.393208333333334,
+            "text": "擦好嘴、下了椅子，赳赳来接小车：“嘀嘀！我们走吧！”"
+          }
+        ],
+        "timingMethod": "One full-book generation; final PCM text-forced sentence alignment, unchanged continuous playback source"
+      }
+    },
+    "track": {
+      "url": "audio/571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a.mp3",
+      "bytes": 775725,
+      "sha256": "571af4bdcf228c7a00771cce8dae8e06d8e83432959475adce837489881efa8a",
+      "duration": 48.393208333333334,
+      "sampleRate": 24000
+    },
+    "voice": {
+      "id": "zh-child-clean",
+      "name": "清亮童声",
+      "synthetic": true,
+      "characterImpersonation": false,
+      "localOnly": true
+    },
+    "production": {
+      "wholeBookSingleGeneration": true,
+      "originalRecordings": 1,
+      "noSentenceSplicing": true,
+      "themeNumber": 4,
+      "cast": [
+        "jojo",
+        "father"
+      ]
+    },
+    "cover": {
+      "url": "covers/826e68bf7981747bf7aac6a48587b214e90bc0c4d06994541f27a301fd240ebd.webp",
+      "bytes": 182028,
+      "sha256": "826e68bf7981747bf7aac6a48587b214e90bc0c4d06994541f27a301fd240ebd"
+    },
+    "art": {
+      "url": "art/cae3ddf3732321cfaabb1ac1693dde09660213192195939cd9a25b31cdcb7535.webp",
+      "bytes": 198734,
+      "sha256": "cae3ddf3732321cfaabb1ac1693dde09660213192195939cd9a25b31cdcb7535",
+      "portrait": {
+        "url": "art/98603445eb7e08576e99a737a33cb83754bbce758c53e455c9ac3162c72bf8a8.webp",
+        "bytes": 229910,
+        "sha256": "98603445eb7e08576e99a737a33cb83754bbce758c53e455c9ac3162c72bf8a8"
+      }
+    }
+  },
+  {
+    "id": "jojo-potty",
+    "title": {
+      "zh": "妈妈，我要尿尿",
+      "en": ""
+    },
+    "kind": "habit",
+    "age": "3岁亲子共读",
+    "author": "本项目原创故事",
+    "source": "本项目原创稿",
+    "sourceWork": "原创习惯绘本（用户指定赳赳角色），非官方动画剧情",
+    "sourceTextSha256": "bc8853d8dc3bfec199b5a41129fc6cbc3a0a4d57c7eaa56fcd8814b4406e22af",
+    "pages": [
+      {
+        "zh": "赳赳在地毯上推小红车。小车开过小桥：“嘀嘀！”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/99292e68fb52111f1d9b6e4eba15181873bbaa8a93b7a0cecf2cb3fd2db2d6f4.webp",
+          "bytes": 313074,
+          "sha256": "99292e68fb52111f1d9b6e4eba15181873bbaa8a93b7a0cecf2cb3fd2db2d6f4",
+          "portrait": {
+            "url": "art/fce65a70be502717267efe44a599e43f2e8ea75b44c2f679b33d8cd00d7ce6b9.webp",
+            "bytes": 316270,
+            "sha256": "fce65a70be502717267efe44a599e43f2e8ea75b44c2f679b33d8cd00d7ce6b9"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳在地毯上推小红车。",
+            "start": 0,
+            "end": 2.43492
+          },
+          {
+            "text": "小车开过小桥：“嘀嘀！”",
+            "start": 2.88445,
+            "end": 5.24445
+          }
+        ]
+      },
+      {
+        "zh": "玩着玩着，他扭了扭小屁股。肚子下面有点胀，他想尿尿了。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/6353ec80e8d0420fc97848898910f44e311efdc707d453bced695e5a2d0d042e.webp",
+          "bytes": 291936,
+          "sha256": "6353ec80e8d0420fc97848898910f44e311efdc707d453bced695e5a2d0d042e",
+          "portrait": {
+            "url": "art/5939ffed28b458e56fa15b003eedc6564502aba068c9bf6008dd034208132f9e.webp",
+            "bytes": 304044,
+            "sha256": "5939ffed28b458e56fa15b003eedc6564502aba068c9bf6008dd034208132f9e"
+          }
+        },
+        "sentences": [
+          {
+            "text": "玩着玩着，他扭了扭小屁股。",
+            "start": 6.03111,
+            "end": 8.6908
+          },
+          {
+            "text": "肚子下面有点胀，他想尿尿了。",
+            "start": 9.2527,
+            "end": 12.39937
+          }
+        ]
+      },
+      {
+        "zh": "赳赳还想玩。妈妈轻轻问：“想尿尿了吗？”他点点头。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/164704d24d2931c179a1c2ac551a28cffdf012661d5d3a4066803f8259e841b3.webp",
+          "bytes": 295042,
+          "sha256": "164704d24d2931c179a1c2ac551a28cffdf012661d5d3a4066803f8259e841b3",
+          "portrait": {
+            "url": "art/773e64981e762b4761db5b5bddd40ac90d01dde024f5c3c9f18224871cb35c3f.webp",
+            "bytes": 325814,
+            "sha256": "773e64981e762b4761db5b5bddd40ac90d01dde024f5c3c9f18224871cb35c3f"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳还想玩。",
+            "start": 13.26096,
+            "end": 14.19747
+          },
+          {
+            "text": "妈妈轻轻问：“想尿尿了吗？”",
+            "start": 14.60953,
+            "end": 17.64382
+          },
+          {
+            "text": "他点点头。",
+            "start": 18.69271,
+            "end": 19.367
+          }
+        ]
+      },
+      {
+        "zh": "“妈妈，我要尿尿！”赳赳把小车停好，伸手找妈妈。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/c2027aee921e75176759c0231c7b37f90b2e7c7615acd0a4d1019b5222a2d646.webp",
+          "bytes": 292580,
+          "sha256": "c2027aee921e75176759c0231c7b37f90b2e7c7615acd0a4d1019b5222a2d646",
+          "portrait": {
+            "url": "art/1f912a84d26ed0142bc8d9500fc56ac74a730365ec29ce22f27fdee9459f9a6e.webp",
+            "bytes": 309892,
+            "sha256": "1f912a84d26ed0142bc8d9500fc56ac74a730365ec29ce22f27fdee9459f9a6e"
+          }
+        },
+        "sentences": [
+          {
+            "text": "“妈妈，我要尿尿！”",
+            "start": 20.15366,
+            "end": 21.61462
+          },
+          {
+            "text": "赳赳把小车停好，伸手找妈妈。",
+            "start": 22.13906,
+            "end": 24.98605
+          }
+        ]
+      },
+      {
+        "zh": "妈妈牵着他：“我们去厕所。小车会在这里等你。”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/ef9a75b6a638025e79675a2e3c1eee07f2d30d59b261c4663215a281e7cf8661.webp",
+          "bytes": 251308,
+          "sha256": "ef9a75b6a638025e79675a2e3c1eee07f2d30d59b261c4663215a281e7cf8661",
+          "portrait": {
+            "url": "art/789dcbc596135339492c17d7e0e9c3bc3ded0054014cee2b58cd3a5b28585cf7.webp",
+            "bytes": 275632,
+            "sha256": "789dcbc596135339492c17d7e0e9c3bc3ded0054014cee2b58cd3a5b28585cf7"
+          }
+        },
+        "sentences": [
+          {
+            "text": "妈妈牵着他：“我们去厕所。",
+            "start": 25.54795,
+            "end": 27.53335
+          },
+          {
+            "text": "小车会在这里等你。”",
+            "start": 28.28256,
+            "end": 29.96827
+          }
+        ]
+      },
+      {
+        "zh": "妈妈帮他脱好裤子，陪他坐稳。嘘——尿尿出来了。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/9482659ff2a52e160d4209c6e76fcaf4c6c6ce32e73f97acabb1678113430797.webp",
+          "bytes": 189994,
+          "sha256": "9482659ff2a52e160d4209c6e76fcaf4c6c6ce32e73f97acabb1678113430797",
+          "portrait": {
+            "url": "art/10fba71b21711a24f2759bba0f10c6953e597be3673617be1aa3398291157c18.webp",
+            "bytes": 234960,
+            "sha256": "10fba71b21711a24f2759bba0f10c6953e597be3673617be1aa3398291157c18"
+          }
+        },
+        "sentences": [
+          {
+            "text": "妈妈帮他脱好裤子，陪他坐稳。",
+            "start": 30.64256,
+            "end": 33.26478
+          },
+          {
+            "text": "嘘——尿尿出来了。",
+            "start": 33.90161,
+            "end": 35.99939
+          }
+        ]
+      },
+      {
+        "zh": "尿完了，妈妈帮他穿好裤子。他们冲好水，再把小手洗干净。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/da9b6984289f9965322ab38f78eac0592a16c0e9a8e6da8ad79d225cf7d114f8.webp",
+          "bytes": 185358,
+          "sha256": "da9b6984289f9965322ab38f78eac0592a16c0e9a8e6da8ad79d225cf7d114f8",
+          "portrait": {
+            "url": "art/b6df32bd878f18098777032d9994b7c48ee52d6f08fbac025a3946cb9acbc153.webp",
+            "bytes": 205254,
+            "sha256": "b6df32bd878f18098777032d9994b7c48ee52d6f08fbac025a3946cb9acbc153"
+          }
+        },
+        "sentences": [
+          {
+            "text": "尿完了，妈妈帮他穿好裤子。",
+            "start": 36.86097,
+            "end": 39.40828
+          },
+          {
+            "text": "他们冲好水，再把小手洗干净。",
+            "start": 39.89526,
+            "end": 42.85463
+          }
+        ]
+      },
+      {
+        "zh": "赳赳回来啦。小车还在原地。“下次想尿尿，我还要告诉妈妈！”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/29345b02574aee9bb5a4f8d065f945893ff725c863db7241453ba191c1869768.webp",
+          "bytes": 263050,
+          "sha256": "29345b02574aee9bb5a4f8d065f945893ff725c863db7241453ba191c1869768",
+          "portrait": {
+            "url": "art/d17c2f73cd5c9cf499385dd83cd8ed39e1ee4bfa6cd1bbb8cf15b376ffc2cceb.webp",
+            "bytes": 312776,
+            "sha256": "d17c2f73cd5c9cf499385dd83cd8ed39e1ee4bfa6cd1bbb8cf15b376ffc2cceb"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳回来啦。",
+            "start": 43.49145,
+            "end": 44.42796
+          },
+          {
+            "text": "小车还在原地。",
+            "start": 45.28955,
+            "end": 46.78796
+          },
+          {
+            "text": "“下次想尿尿，我还要告诉妈妈！”",
+            "start": 47.34987,
+            "end": 50.49654
+          }
+        ]
+      }
+    ],
+    "audio": {
+      "zh": [
+        {
+          "url": "audio/0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc.mp3",
+          "bytes": 810285,
+          "sha256": "0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc",
+          "page": 0,
+          "start": 0.0,
+          "end": 5.91111,
+          "text": "赳赳在地毯上推小红车。小车开过小桥：“嘀嘀！”",
+          "duration": 5.91111
+        },
+        {
+          "url": "audio/0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc.mp3",
+          "bytes": 810285,
+          "sha256": "0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc",
+          "page": 1,
+          "start": 5.91111,
+          "end": 13.140960000000002,
+          "text": "玩着玩着，他扭了扭小屁股。肚子下面有点胀，他想尿尿了。",
+          "duration": 7.229850000000002
+        },
+        {
+          "url": "audio/0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc.mp3",
+          "bytes": 810285,
+          "sha256": "0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc",
+          "page": 2,
+          "start": 13.140960000000002,
+          "end": 20.033659999999998,
+          "text": "赳赳还想玩。妈妈轻轻问：“想尿尿了吗？”他点点头。",
+          "duration": 6.892699999999996
+        },
+        {
+          "url": "audio/0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc.mp3",
+          "bytes": 810285,
+          "sha256": "0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc",
+          "page": 3,
+          "start": 20.033659999999998,
+          "end": 25.42795,
+          "text": "“妈妈，我要尿尿！”赳赳把小车停好，伸手找妈妈。",
+          "duration": 5.394290000000002
+        },
+        {
+          "url": "audio/0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc.mp3",
+          "bytes": 810285,
+          "sha256": "0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc",
+          "page": 4,
+          "start": 25.42795,
+          "end": 30.52256,
+          "text": "妈妈牵着他：“我们去厕所。小车会在这里等你。”",
+          "duration": 5.094609999999999
+        },
+        {
+          "url": "audio/0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc.mp3",
+          "bytes": 810285,
+          "sha256": "0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc",
+          "page": 5,
+          "start": 30.52256,
+          "end": 36.740970000000004,
+          "text": "妈妈帮他脱好裤子，陪他坐稳。嘘——尿尿出来了。",
+          "duration": 6.218410000000006
+        },
+        {
+          "url": "audio/0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc.mp3",
+          "bytes": 810285,
+          "sha256": "0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc",
+          "page": 6,
+          "start": 36.740970000000004,
+          "end": 43.37145,
+          "text": "尿完了，妈妈帮他穿好裤子。他们冲好水，再把小手洗干净。",
+          "duration": 6.630479999999999
+        },
+        {
+          "url": "audio/0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc.mp3",
+          "bytes": 810285,
+          "sha256": "0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc",
+          "page": 7,
+          "start": 43.37145,
+          "end": 50.54441666666666,
+          "text": "赳赳回来啦。小车还在原地。“下次想尿尿，我还要告诉妈妈！”",
+          "duration": 7.17296666666666
+        }
+      ],
+      "en": []
+    },
+    "narration": {
+      "zh": {
+        "trackSha256": "0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc",
+        "duration": 50.54441666666666,
+        "sampleRate": 24000,
+        "pages": [
+          {
+            "page": 0,
+            "start": 0.0,
+            "end": 5.91111,
+            "text": "赳赳在地毯上推小红车。小车开过小桥：“嘀嘀！”"
+          },
+          {
+            "page": 1,
+            "start": 5.91111,
+            "end": 13.140960000000002,
+            "text": "玩着玩着，他扭了扭小屁股。肚子下面有点胀，他想尿尿了。"
+          },
+          {
+            "page": 2,
+            "start": 13.140960000000002,
+            "end": 20.033659999999998,
+            "text": "赳赳还想玩。妈妈轻轻问：“想尿尿了吗？”他点点头。"
+          },
+          {
+            "page": 3,
+            "start": 20.033659999999998,
+            "end": 25.42795,
+            "text": "“妈妈，我要尿尿！”赳赳把小车停好，伸手找妈妈。"
+          },
+          {
+            "page": 4,
+            "start": 25.42795,
+            "end": 30.52256,
+            "text": "妈妈牵着他：“我们去厕所。小车会在这里等你。”"
+          },
+          {
+            "page": 5,
+            "start": 30.52256,
+            "end": 36.740970000000004,
+            "text": "妈妈帮他脱好裤子，陪他坐稳。嘘——尿尿出来了。"
+          },
+          {
+            "page": 6,
+            "start": 36.740970000000004,
+            "end": 43.37145,
+            "text": "尿完了，妈妈帮他穿好裤子。他们冲好水，再把小手洗干净。"
+          },
+          {
+            "page": 7,
+            "start": 43.37145,
+            "end": 50.54441666666666,
+            "text": "赳赳回来啦。小车还在原地。“下次想尿尿，我还要告诉妈妈！”"
+          }
+        ],
+        "timingMethod": "One full-book generation; final PCM text-forced sentence alignment, unchanged continuous playback source"
+      }
+    },
+    "track": {
+      "url": "audio/0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc.mp3",
+      "bytes": 810285,
+      "sha256": "0a56c3e04045846b9c7a21144b9166fe2892d1aabf28891da001c12d7e6fcbfc",
+      "duration": 50.54441666666666,
+      "sampleRate": 24000
+    },
+    "voice": {
+      "id": "zh-child-clean",
+      "name": "清亮童声",
+      "synthetic": true,
+      "characterImpersonation": false,
+      "localOnly": true
+    },
+    "production": {
+      "wholeBookSingleGeneration": true,
+      "originalRecordings": 1,
+      "noSentenceSplicing": true,
+      "themeNumber": 5,
+      "cast": [
+        "jojo",
+        "mother"
+      ]
+    },
+    "cover": {
+      "url": "covers/f459efd22ad339e45048bceb06d440ac39e7508ebc93f613a43f41bef2fd32c9.webp",
+      "bytes": 246262,
+      "sha256": "f459efd22ad339e45048bceb06d440ac39e7508ebc93f613a43f41bef2fd32c9"
+    },
+    "art": {
+      "url": "art/99292e68fb52111f1d9b6e4eba15181873bbaa8a93b7a0cecf2cb3fd2db2d6f4.webp",
+      "bytes": 313074,
+      "sha256": "99292e68fb52111f1d9b6e4eba15181873bbaa8a93b7a0cecf2cb3fd2db2d6f4",
+      "portrait": {
+        "url": "art/fce65a70be502717267efe44a599e43f2e8ea75b44c2f679b33d8cd00d7ce6b9.webp",
+        "bytes": 316270,
+        "sha256": "fce65a70be502717267efe44a599e43f2e8ea75b44c2f679b33d8cd00d7ce6b9"
+      }
+    }
+  },
+  {
+    "id": "jojo-one-toy",
+    "title": {
+      "zh": "积木先回家",
+      "en": ""
+    },
+    "kind": "habit",
+    "age": "3岁亲子共读",
+    "author": "本项目原创故事",
+    "source": "本项目原创稿",
+    "sourceWork": "原创习惯绘本（用户指定赳赳角色），非官方动画剧情",
+    "sourceTextSha256": "45646f8e3e0d9ce86150543be951fcae900d4ae040b01e4efc989aa9098ff9da",
+    "pages": [
+      {
+        "zh": "赳赳和哥哥搭了一座小房子。红积木、黄积木，摆了满满一地。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/e40fc91c708bdc65287ad0f532a1c5461fff78a62cd5f0405679858a4d89e577.webp",
+          "bytes": 285166,
+          "sha256": "e40fc91c708bdc65287ad0f532a1c5461fff78a62cd5f0405679858a4d89e577",
+          "portrait": {
+            "url": "art/054217d3dbcf0307646e9c60992caad8a9d7a989b2de3c2c925def590a703a5e.webp",
+            "bytes": 319078,
+            "sha256": "054217d3dbcf0307646e9c60992caad8a9d7a989b2de3c2c925def590a703a5e"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳和哥哥搭了一座小房子。",
+            "start": 0,
+            "end": 2.84885
+          },
+          {
+            "text": "红积木、黄积木，摆了满满一地。",
+            "start": 2.84885,
+            "end": 6.17251
+          }
+        ]
+      },
+      {
+        "zh": "他看见小红车：“我要开车啦！”小车刚走，就碰到了积木。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/75f062d368451a2bbd6a758d8ce1bb56410d0e131a3e4b250be345d7cc096474.webp",
+          "bytes": 290730,
+          "sha256": "75f062d368451a2bbd6a758d8ce1bb56410d0e131a3e4b250be345d7cc096474",
+          "portrait": {
+            "url": "art/2cd8364df0e026c04ca4c9e5d17d0bd686fb6aeb8e53e3a212b527f490b7edad.webp",
+            "bytes": 314218,
+            "sha256": "2cd8364df0e026c04ca4c9e5d17d0bd686fb6aeb8e53e3a212b527f490b7edad"
+          }
+        },
+        "sentences": [
+          {
+            "text": "他看见小红车：“我要开车啦！”",
+            "start": 7.12213,
+            "end": 9.75184
+          },
+          {
+            "text": "小车刚走，就碰到了积木。",
+            "start": 10.62841,
+            "end": 13.14854
+          }
+        ]
+      },
+      {
+        "zh": "“开不过去。”赳赳停下来。哥哥说：“积木先回家，再请小车来。”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/e2dbc03d589f128a3ea8c0dc7d4fa3bac8051b79a6f1a3d6bf93a365ff3f18a9.webp",
+          "bytes": 303282,
+          "sha256": "e2dbc03d589f128a3ea8c0dc7d4fa3bac8051b79a6f1a3d6bf93a365ff3f18a9",
+          "portrait": {
+            "url": "art/69a211b338e87946c12cf744d40a0fee93553e5634eaa36d82e08529e3afcb83.webp",
+            "bytes": 338326,
+            "sha256": "69a211b338e87946c12cf744d40a0fee93553e5634eaa36d82e08529e3afcb83"
+          }
+        },
+        "sentences": [
+          {
+            "text": "“开不过去。”",
+            "start": 13.84249,
+            "end": 14.71906
+          },
+          {
+            "text": "赳赳停下来。",
+            "start": 15.44954,
+            "end": 16.4722
+          },
+          {
+            "text": "哥哥说：“积木先回家，再请小车来。”",
+            "start": 16.87396,
+            "end": 20.67243
+          }
+        ]
+      },
+      {
+        "zh": "赳赳拿起一块红积木，放进篮子：“你先回家。”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/fa5759cfa58d2691d928b7d5cdc697754c2b65fb621d2165fe7c42b77b760e0f.webp",
+          "bytes": 309228,
+          "sha256": "fa5759cfa58d2691d928b7d5cdc697754c2b65fb621d2165fe7c42b77b760e0f",
+          "portrait": {
+            "url": "art/1d3e37ade92929af6470c14a514ee3d5dd3b7ac6e8d17c246d49906ca582cc95.webp",
+            "bytes": 364464,
+            "sha256": "1d3e37ade92929af6470c14a514ee3d5dd3b7ac6e8d17c246d49906ca582cc95"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳拿起一块红积木，放进篮子：“你先回家。”",
+            "start": 21.43943,
+            "end": 25.12833
+          }
+        ]
+      },
+      {
+        "zh": "黄积木也回家。哥哥递一块，赳赳放一块。篮子慢慢满起来。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/b6b6a317e77083d015892292611974c6abea90a6b26f95b74d87af2039ac06e3.webp",
+          "bytes": 298004,
+          "sha256": "b6b6a317e77083d015892292611974c6abea90a6b26f95b74d87af2039ac06e3",
+          "portrait": {
+            "url": "art/90e075b92bffecdb120039189d873a124fbe34b8e71b9afa11447c45188927de.webp",
+            "bytes": 300952,
+            "sha256": "90e075b92bffecdb120039189d873a124fbe34b8e71b9afa11447c45188927de"
+          }
+        },
+        "sentences": [
+          {
+            "text": "黄积木也回家。",
+            "start": 25.89533,
+            "end": 26.99104
+          },
+          {
+            "text": "哥哥递一块，赳赳放一块。",
+            "start": 27.3928,
+            "end": 29.69379
+          },
+          {
+            "text": "篮子慢慢满起来。",
+            "start": 30.1686,
+            "end": 31.62955
+          }
+        ]
+      },
+      {
+        "zh": "还剩小房子。赳赳一块块拆下来，轻轻放进篮子里。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/31f3f2d333518cdf8abb49ac73f4bcdb79caaf19ae1c9f9f3af4dd7267bf8c0a.webp",
+          "bytes": 283002,
+          "sha256": "31f3f2d333518cdf8abb49ac73f4bcdb79caaf19ae1c9f9f3af4dd7267bf8c0a",
+          "portrait": {
+            "url": "art/36c54f5ced8f1a1a221f4eacbefbedaeecba47e29b5c5af1c74a0308adb4e973.webp",
+            "bytes": 318630,
+            "sha256": "36c54f5ced8f1a1a221f4eacbefbedaeecba47e29b5c5af1c74a0308adb4e973"
+          }
+        },
+        "sentences": [
+          {
+            "text": "还剩小房子。",
+            "start": 32.54264,
+            "end": 33.41921
+          },
+          {
+            "text": "赳赳一块块拆下来，轻轻放进篮子里。",
+            "start": 33.93055,
+            "end": 37.07159
+          }
+        ]
+      },
+      {
+        "zh": "地毯空出来了。赳赳把篮子放好，再拿来小红车。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/531f6d4e47f1679b10b697ba65d05a5b5d39c2645aa8171bc610b57483f73482.webp",
+          "bytes": 283056,
+          "sha256": "531f6d4e47f1679b10b697ba65d05a5b5d39c2645aa8171bc610b57483f73482",
+          "portrait": {
+            "url": "art/8c5cdb4036f5d691be6172e92e7f26882c48a17ac474b7cac088af9e1640ba4c.webp",
+            "bytes": 353374,
+            "sha256": "8c5cdb4036f5d691be6172e92e7f26882c48a17ac474b7cac088af9e1640ba4c"
+          }
+        },
+        "sentences": [
+          {
+            "text": "地毯空出来了。",
+            "start": 38.05773,
+            "end": 39.04387
+          },
+          {
+            "text": "赳赳把篮子放好，再拿来小红车。",
+            "start": 39.66477,
+            "end": 42.76929
+          }
+        ]
+      },
+      {
+        "zh": "“嘀嘀，这次开得过去啦！”小车绕了一圈，赳赳笑了。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/e22731322f28518c17ef5db191dc850d1fcc89c372e64456fe1ada2bf98762a8.webp",
+          "bytes": 305258,
+          "sha256": "e22731322f28518c17ef5db191dc850d1fcc89c372e64456fe1ada2bf98762a8",
+          "portrait": {
+            "url": "art/7d92d2843fc03fba3ced4aaa9b4f3af823384becc021f11591e19b98c228fd3d.webp",
+            "bytes": 329138,
+            "sha256": "7d92d2843fc03fba3ced4aaa9b4f3af823384becc021f11591e19b98c228fd3d"
+          }
+        },
+        "sentences": [
+          {
+            "text": "“嘀嘀，这次开得过去啦！”",
+            "start": 43.46324,
+            "end": 45.61814
+          },
+          {
+            "text": "小车绕了一圈，赳赳笑了。",
+            "start": 46.45819,
+            "end": 49.23399
+          }
+        ]
+      }
+    ],
+    "audio": {
+      "zh": [
+        {
+          "url": "audio/19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74.mp3",
+          "bytes": 789549,
+          "sha256": "19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74",
+          "page": 0,
+          "start": 0.0,
+          "end": 7.00213,
+          "text": "赳赳和哥哥搭了一座小房子。红积木、黄积木，摆了满满一地。",
+          "duration": 7.00213
+        },
+        {
+          "url": "audio/19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74.mp3",
+          "bytes": 789549,
+          "sha256": "19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74",
+          "page": 1,
+          "start": 7.00213,
+          "end": 13.72249,
+          "text": "他看见小红车：“我要开车啦！”小车刚走，就碰到了积木。",
+          "duration": 6.72036
+        },
+        {
+          "url": "audio/19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74.mp3",
+          "bytes": 789549,
+          "sha256": "19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74",
+          "page": 2,
+          "start": 13.72249,
+          "end": 21.31943,
+          "text": "“开不过去。”赳赳停下来。哥哥说：“积木先回家，再请小车来。”",
+          "duration": 7.59694
+        },
+        {
+          "url": "audio/19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74.mp3",
+          "bytes": 789549,
+          "sha256": "19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74",
+          "page": 3,
+          "start": 21.31943,
+          "end": 25.77533,
+          "text": "赳赳拿起一块红积木，放进篮子：“你先回家。”",
+          "duration": 4.4559
+        },
+        {
+          "url": "audio/19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74.mp3",
+          "bytes": 789549,
+          "sha256": "19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74",
+          "page": 4,
+          "start": 25.77533,
+          "end": 32.42264,
+          "text": "黄积木也回家。哥哥递一块，赳赳放一块。篮子慢慢满起来。",
+          "duration": 6.647310000000001
+        },
+        {
+          "url": "audio/19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74.mp3",
+          "bytes": 789549,
+          "sha256": "19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74",
+          "page": 5,
+          "start": 32.42264,
+          "end": 37.93773,
+          "text": "还剩小房子。赳赳一块块拆下来，轻轻放进篮子里。",
+          "duration": 5.515090000000001
+        },
+        {
+          "url": "audio/19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74.mp3",
+          "bytes": 789549,
+          "sha256": "19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74",
+          "page": 6,
+          "start": 37.93773,
+          "end": 43.34324,
+          "text": "地毯空出来了。赳赳把篮子放好，再拿来小红车。",
+          "duration": 5.40551
+        },
+        {
+          "url": "audio/19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74.mp3",
+          "bytes": 789549,
+          "sha256": "19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74",
+          "page": 7,
+          "start": 43.34324,
+          "end": 49.26320833333333,
+          "text": "“嘀嘀，这次开得过去啦！”小车绕了一圈，赳赳笑了。",
+          "duration": 5.91996833333333
+        }
+      ],
+      "en": []
+    },
+    "narration": {
+      "zh": {
+        "trackSha256": "19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74",
+        "duration": 49.26320833333333,
+        "sampleRate": 24000,
+        "pages": [
+          {
+            "page": 0,
+            "start": 0.0,
+            "end": 7.00213,
+            "text": "赳赳和哥哥搭了一座小房子。红积木、黄积木，摆了满满一地。"
+          },
+          {
+            "page": 1,
+            "start": 7.00213,
+            "end": 13.72249,
+            "text": "他看见小红车：“我要开车啦！”小车刚走，就碰到了积木。"
+          },
+          {
+            "page": 2,
+            "start": 13.72249,
+            "end": 21.31943,
+            "text": "“开不过去。”赳赳停下来。哥哥说：“积木先回家，再请小车来。”"
+          },
+          {
+            "page": 3,
+            "start": 21.31943,
+            "end": 25.77533,
+            "text": "赳赳拿起一块红积木，放进篮子：“你先回家。”"
+          },
+          {
+            "page": 4,
+            "start": 25.77533,
+            "end": 32.42264,
+            "text": "黄积木也回家。哥哥递一块，赳赳放一块。篮子慢慢满起来。"
+          },
+          {
+            "page": 5,
+            "start": 32.42264,
+            "end": 37.93773,
+            "text": "还剩小房子。赳赳一块块拆下来，轻轻放进篮子里。"
+          },
+          {
+            "page": 6,
+            "start": 37.93773,
+            "end": 43.34324,
+            "text": "地毯空出来了。赳赳把篮子放好，再拿来小红车。"
+          },
+          {
+            "page": 7,
+            "start": 43.34324,
+            "end": 49.26320833333333,
+            "text": "“嘀嘀，这次开得过去啦！”小车绕了一圈，赳赳笑了。"
+          }
+        ],
+        "timingMethod": "One full-book generation; final PCM text-forced sentence alignment, unchanged continuous playback source"
+      }
+    },
+    "track": {
+      "url": "audio/19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74.mp3",
+      "bytes": 789549,
+      "sha256": "19d5cb7b3f23b55ae00737ea851f3afd6968c13737b6318030724585627dbe74",
+      "duration": 49.26320833333333,
+      "sampleRate": 24000
+    },
+    "voice": {
+      "id": "zh-child-clean",
+      "name": "清亮童声",
+      "synthetic": true,
+      "characterImpersonation": false,
+      "localOnly": true
+    },
+    "production": {
+      "wholeBookSingleGeneration": true,
+      "originalRecordings": 1,
+      "noSentenceSplicing": true,
+      "themeNumber": 7,
+      "cast": [
+        "jojo",
+        "brother"
+      ]
+    },
+    "cover": {
+      "url": "covers/739d892c9943a2c50574de79f6c33825f3d80f9d7ff372baf76f5feb07d36526.webp",
+      "bytes": 283920,
+      "sha256": "739d892c9943a2c50574de79f6c33825f3d80f9d7ff372baf76f5feb07d36526"
+    },
+    "art": {
+      "url": "art/e40fc91c708bdc65287ad0f532a1c5461fff78a62cd5f0405679858a4d89e577.webp",
+      "bytes": 285166,
+      "sha256": "e40fc91c708bdc65287ad0f532a1c5461fff78a62cd5f0405679858a4d89e577",
+      "portrait": {
+        "url": "art/054217d3dbcf0307646e9c60992caad8a9d7a989b2de3c2c925def590a703a5e.webp",
+        "bytes": 319078,
+        "sha256": "054217d3dbcf0307646e9c60992caad8a9d7a989b2de3c2c925def590a703a5e"
+      }
+    }
+  },
+  {
+    "id": "jojo-ask-first",
+    "title": {
+      "zh": "红画笔，借一下",
+      "en": ""
+    },
+    "kind": "habit",
+    "age": "3岁亲子共读",
+    "author": "本项目原创故事",
+    "source": "本项目原创稿",
+    "sourceWork": "原创习惯绘本（用户指定赳赳角色），非官方动画剧情",
+    "sourceTextSha256": "73ba79e7e4d19cb9351693cccd67a6f5b123badf906dbfc05907419c697cc63d",
+    "pages": [
+      {
+        "zh": "姐姐在画小花。赳赳也想画太阳，可他手里没有红画笔。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/0e117572c940fceeed7e90a3a352eebc4ef9a7936e10a8c8708ce92e424c63c5.webp",
+          "bytes": 318160,
+          "sha256": "0e117572c940fceeed7e90a3a352eebc4ef9a7936e10a8c8708ce92e424c63c5",
+          "portrait": {
+            "url": "art/3b0cdd538747b08f72eb49b7755774f3f7db02c6b325c7281beb0cc2147667d8.webp",
+            "bytes": 337374,
+            "sha256": "3b0cdd538747b08f72eb49b7755774f3f7db02c6b325c7281beb0cc2147667d8"
+          }
+        },
+        "sentences": [
+          {
+            "text": "姐姐在画小花。",
+            "start": 0,
+            "end": 1.41963
+          },
+          {
+            "text": "赳赳也想画太阳，可他手里没有红画笔。",
+            "start": 2.05058,
+            "end": 6.34892
+          }
+        ]
+      },
+      {
+        "zh": "他伸出小手，就要拿姐姐的笔。姐姐轻轻说：“这支笔我正在用。”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/7ca72e8a18025d20ed70d2be20fedf7957c19aebb71e33340667d44253392097.webp",
+          "bytes": 300006,
+          "sha256": "7ca72e8a18025d20ed70d2be20fedf7957c19aebb71e33340667d44253392097",
+          "portrait": {
+            "url": "art/bfe393d2d2815b3297c7ecc86d57314616eb3482f36d7930b367ad7162a33841.webp",
+            "bytes": 299816,
+            "sha256": "bfe393d2d2815b3297c7ecc86d57314616eb3482f36d7930b367ad7162a33841"
+          }
+        },
+        "sentences": [
+          {
+            "text": "他伸出小手，就要拿姐姐的笔。",
+            "start": 7.21647,
+            "end": 10.01631
+          },
+          {
+            "text": "姐姐轻轻说：“这支笔我正在用。”",
+            "start": 10.48952,
+            "end": 13.88087
+          }
+        ]
+      },
+      {
+        "zh": "赳赳把手收回来：“姐姐，我可以借一下红画笔吗？”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/42c09902edeff9afc45ee23b2f9aca497fe1019b57c2c181162be4518012ab83.webp",
+          "bytes": 287260,
+          "sha256": "42c09902edeff9afc45ee23b2f9aca497fe1019b57c2c181162be4518012ab83",
+          "portrait": {
+            "url": "art/61766b35e9f3522392b84c9ef65203ba80f0cbcb2cfecf2f980570b6f0237f47.webp",
+            "bytes": 303968,
+            "sha256": "61766b35e9f3522392b84c9ef65203ba80f0cbcb2cfecf2f980570b6f0237f47"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳把手收回来：“姐姐，我可以借一下红画笔吗？”",
+            "start": 14.59068,
+            "end": 19.40167
+          }
+        ]
+      },
+      {
+        "zh": "“可以。我画完这一小片，就给你。”姐姐涂呀涂，花瓣红了。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/0a2856e8c95a73ffc268953e8d1297f7cc410b1ecdbad7e397122c5e4bac8f8c.webp",
+          "bytes": 285662,
+          "sha256": "0a2856e8c95a73ffc268953e8d1297f7cc410b1ecdbad7e397122c5e4bac8f8c",
+          "portrait": {
+            "url": "art/1945e145946cb799ae7dea94bd07ba100cc9e6685a72105c2d2ba9810bc46706.webp",
+            "bytes": 318490,
+            "sha256": "1945e145946cb799ae7dea94bd07ba100cc9e6685a72105c2d2ba9810bc46706"
+          }
+        },
+        "sentences": [
+          {
+            "text": "“可以。",
+            "start": 19.79601,
+            "end": 20.30865
+          },
+          {
+            "text": "我画完这一小片，就给你。”",
+            "start": 20.90017,
+            "end": 23.22679
+          },
+          {
+            "text": "姐姐涂呀涂，花瓣红了。",
+            "start": 23.85774,
+            "end": 26.2238
+          }
+        ]
+      },
+      {
+        "zh": "姐姐把画笔递过来。赳赳接住：“谢谢姐姐！”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/a9374c3338d4d8601f9b3af9c2242e864bd3be9f48cb50a587e5ca7a61db4032.webp",
+          "bytes": 253550,
+          "sha256": "a9374c3338d4d8601f9b3af9c2242e864bd3be9f48cb50a587e5ca7a61db4032",
+          "portrait": {
+            "url": "art/404bf7c5f0adb83551682fc00c546f2b63ccca46a2f3e438b9837601a04f3e00.webp",
+            "bytes": 312444,
+            "sha256": "404bf7c5f0adb83551682fc00c546f2b63ccca46a2f3e438b9837601a04f3e00"
+          }
+        },
+        "sentences": [
+          {
+            "text": "姐姐把画笔递过来。",
+            "start": 27.05192,
+            "end": 28.35325
+          },
+          {
+            "text": "赳赳接住：“谢谢姐姐！”",
+            "start": 29.06307,
+            "end": 30.99534
+          }
+        ]
+      },
+      {
+        "zh": "圆圆的太阳，短短的光。赳赳用红画笔画呀画。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/84b30ed658585c0cc12c62dc7964f202b59378f7e3c1b75b82ced2cc6f9f8c46.webp",
+          "bytes": 286392,
+          "sha256": "84b30ed658585c0cc12c62dc7964f202b59378f7e3c1b75b82ced2cc6f9f8c46",
+          "portrait": {
+            "url": "art/c95570659c75666f86915f9352b39a5ef79d8a5c1b679490eccd88760f56cf28.webp",
+            "bytes": 328952,
+            "sha256": "c95570659c75666f86915f9352b39a5ef79d8a5c1b679490eccd88760f56cf28"
+          }
+        },
+        "sentences": [
+          {
+            "text": "圆圆的太阳，短短的光。",
+            "start": 31.62629,
+            "end": 33.75574
+          },
+          {
+            "text": "赳赳用红画笔画呀画。",
+            "start": 34.42613,
+            "end": 37.58087
+          }
+        ]
+      },
+      {
+        "zh": "画好了。赳赳把笔还给姐姐：“给你，我用好啦。”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/1abbba2fe418125ae138631433650ad1133880c1ee68338c3408e10cde09ca3b.webp",
+          "bytes": 286326,
+          "sha256": "1abbba2fe418125ae138631433650ad1133880c1ee68338c3408e10cde09ca3b",
+          "portrait": {
+            "url": "art/4bb23f94622cc7a213eb6ea94feaee6e1b2d30de35d3fb6c3d026e144168858c.webp",
+            "bytes": 298288,
+            "sha256": "4bb23f94622cc7a213eb6ea94feaee6e1b2d30de35d3fb6c3d026e144168858c"
+          }
+        },
+        "sentences": [
+          {
+            "text": "画好了。",
+            "start": 38.52729,
+            "end": 39.03994
+          },
+          {
+            "text": "赳赳把笔还给姐姐：“给你，我用好啦。”",
+            "start": 39.67089,
+            "end": 43.69318
+          }
+        ]
+      },
+      {
+        "zh": "姐姐的花，赳赳的太阳，都画好啦。红画笔回到笔盒里，等着下一次画画。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/257ce1dcf5247df24991bb827198586b6ae44b4fc84ecb27924dd6fa6bc2d2f1.webp",
+          "bytes": 279774,
+          "sha256": "257ce1dcf5247df24991bb827198586b6ae44b4fc84ecb27924dd6fa6bc2d2f1",
+          "portrait": {
+            "url": "art/b8be5ef6f4a506d56ea9f32f9aa426317143330e689f156e248e94ff97648ad7.webp",
+            "bytes": 337094,
+            "sha256": "b8be5ef6f4a506d56ea9f32f9aa426317143330e689f156e248e94ff97648ad7"
+          }
+        },
+        "sentences": [
+          {
+            "text": "姐姐的花，赳赳的太阳，都画好啦。",
+            "start": 45.54659,
+            "end": 48.50417
+          },
+          {
+            "text": "红画笔回到笔盒里，等着下一次画画。",
+            "start": 49.13511,
+            "end": 53.11798
+          }
+        ]
+      }
+    ],
+    "audio": {
+      "zh": [
+        {
+          "url": "audio/fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c.mp3",
+          "bytes": 852525,
+          "sha256": "fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c",
+          "page": 0,
+          "start": 0.0,
+          "end": 7.09647,
+          "text": "姐姐在画小花。赳赳也想画太阳，可他手里没有红画笔。",
+          "duration": 7.09647
+        },
+        {
+          "url": "audio/fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c.mp3",
+          "bytes": 852525,
+          "sha256": "fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c",
+          "page": 1,
+          "start": 7.09647,
+          "end": 14.470680000000002,
+          "text": "他伸出小手，就要拿姐姐的笔。姐姐轻轻说：“这支笔我正在用。”",
+          "duration": 7.3742100000000015
+        },
+        {
+          "url": "audio/fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c.mp3",
+          "bytes": 852525,
+          "sha256": "fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c",
+          "page": 2,
+          "start": 14.470680000000002,
+          "end": 19.676009999999998,
+          "text": "赳赳把手收回来：“姐姐，我可以借一下红画笔吗？”",
+          "duration": 5.2053299999999965
+        },
+        {
+          "url": "audio/fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c.mp3",
+          "bytes": 852525,
+          "sha256": "fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c",
+          "page": 3,
+          "start": 19.676009999999998,
+          "end": 26.931919999999998,
+          "text": "“可以。我画完这一小片，就给你。”姐姐涂呀涂，花瓣红了。",
+          "duration": 7.25591
+        },
+        {
+          "url": "audio/fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c.mp3",
+          "bytes": 852525,
+          "sha256": "fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c",
+          "page": 4,
+          "start": 26.931919999999998,
+          "end": 31.50629,
+          "text": "姐姐把画笔递过来。赳赳接住：“谢谢姐姐！”",
+          "duration": 4.574370000000002
+        },
+        {
+          "url": "audio/fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c.mp3",
+          "bytes": 852525,
+          "sha256": "fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c",
+          "page": 5,
+          "start": 31.50629,
+          "end": 38.40729,
+          "text": "圆圆的太阳，短短的光。赳赳用红画笔画呀画。",
+          "duration": 6.901000000000003
+        },
+        {
+          "url": "audio/fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c.mp3",
+          "bytes": 852525,
+          "sha256": "fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c",
+          "page": 6,
+          "start": 38.40729,
+          "end": 45.426590000000004,
+          "text": "画好了。赳赳把笔还给姐姐：“给你，我用好啦。”",
+          "duration": 7.019300000000001
+        },
+        {
+          "url": "audio/fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c.mp3",
+          "bytes": 852525,
+          "sha256": "fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c",
+          "page": 7,
+          "start": 45.426590000000004,
+          "end": 53.18895833333333,
+          "text": "姐姐的花，赳赳的太阳，都画好啦。红画笔回到笔盒里，等着下一次画画。",
+          "duration": 7.7623683333333275
+        }
+      ],
+      "en": []
+    },
+    "narration": {
+      "zh": {
+        "trackSha256": "fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c",
+        "duration": 53.18895833333333,
+        "sampleRate": 24000,
+        "pages": [
+          {
+            "page": 0,
+            "start": 0.0,
+            "end": 7.09647,
+            "text": "姐姐在画小花。赳赳也想画太阳，可他手里没有红画笔。"
+          },
+          {
+            "page": 1,
+            "start": 7.09647,
+            "end": 14.470680000000002,
+            "text": "他伸出小手，就要拿姐姐的笔。姐姐轻轻说：“这支笔我正在用。”"
+          },
+          {
+            "page": 2,
+            "start": 14.470680000000002,
+            "end": 19.676009999999998,
+            "text": "赳赳把手收回来：“姐姐，我可以借一下红画笔吗？”"
+          },
+          {
+            "page": 3,
+            "start": 19.676009999999998,
+            "end": 26.931919999999998,
+            "text": "“可以。我画完这一小片，就给你。”姐姐涂呀涂，花瓣红了。"
+          },
+          {
+            "page": 4,
+            "start": 26.931919999999998,
+            "end": 31.50629,
+            "text": "姐姐把画笔递过来。赳赳接住：“谢谢姐姐！”"
+          },
+          {
+            "page": 5,
+            "start": 31.50629,
+            "end": 38.40729,
+            "text": "圆圆的太阳，短短的光。赳赳用红画笔画呀画。"
+          },
+          {
+            "page": 6,
+            "start": 38.40729,
+            "end": 45.426590000000004,
+            "text": "画好了。赳赳把笔还给姐姐：“给你，我用好啦。”"
+          },
+          {
+            "page": 7,
+            "start": 45.426590000000004,
+            "end": 53.18895833333333,
+            "text": "姐姐的花，赳赳的太阳，都画好啦。红画笔回到笔盒里，等着下一次画画。"
+          }
+        ],
+        "timingMethod": "One full-book generation; final PCM text-forced sentence alignment, unchanged continuous playback source"
+      }
+    },
+    "track": {
+      "url": "audio/fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c.mp3",
+      "bytes": 852525,
+      "sha256": "fc7c4c98e6bc7846ae5251a7ca3c216c470454a2b311807fdd1406319a18d79c",
+      "duration": 53.18895833333333,
+      "sampleRate": 24000
+    },
+    "voice": {
+      "id": "zh-child-clean",
+      "name": "清亮童声",
+      "synthetic": true,
+      "characterImpersonation": false,
+      "localOnly": true
+    },
+    "production": {
+      "wholeBookSingleGeneration": true,
+      "originalRecordings": 1,
+      "noSentenceSplicing": true,
+      "themeNumber": 9,
+      "cast": [
+        "jojo",
+        "sister"
+      ]
+    },
+    "cover": {
+      "url": "covers/9b833b4d3c4c3a7764409d64a88dec99a92435033f146c712c04e36a579e1c7e.webp",
+      "bytes": 243144,
+      "sha256": "9b833b4d3c4c3a7764409d64a88dec99a92435033f146c712c04e36a579e1c7e"
+    },
+    "art": {
+      "url": "art/0e117572c940fceeed7e90a3a352eebc4ef9a7936e10a8c8708ce92e424c63c5.webp",
+      "bytes": 318160,
+      "sha256": "0e117572c940fceeed7e90a3a352eebc4ef9a7936e10a8c8708ce92e424c63c5",
+      "portrait": {
+        "url": "art/3b0cdd538747b08f72eb49b7755774f3f7db02c6b325c7281beb0cc2147667d8.webp",
+        "bytes": 337374,
+        "sha256": "3b0cdd538747b08f72eb49b7755774f3f7db02c6b325c7281beb0cc2147667d8"
+      }
+    }
+  },
+  {
+    "id": "jojo-spill",
+    "title": {
+      "zh": "水洒了，一起擦",
+      "en": ""
+    },
+    "kind": "habit",
+    "age": "3岁亲子共读",
+    "author": "本项目原创故事",
+    "source": "本项目原创稿",
+    "sourceWork": "原创习惯绘本（用户指定赳赳角色），非官方动画剧情",
+    "sourceTextSha256": "14b4d25f875540980f567499c47818da98aa013968ad2ad87bda0a77255c52fb",
+    "pages": [
+      {
+        "zh": "赳赳和豆豆坐着喝水。赳赳一转身，碰倒了自己的小杯子。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/308b066d5fe704531fa65be138fa8b6ab019549d04467f89cb7f880f4e334318.webp",
+          "bytes": 250180,
+          "sha256": "308b066d5fe704531fa65be138fa8b6ab019549d04467f89cb7f880f4e334318",
+          "portrait": {
+            "url": "art/22eab7f4c04d7721711d95aa2ba9c59794e1ad3d39131f296c3938a844360351.webp",
+            "bytes": 279426,
+            "sha256": "22eab7f4c04d7721711d95aa2ba9c59794e1ad3d39131f296c3938a844360351"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳和豆豆坐着喝水。",
+            "start": 0,
+            "end": 2.25484
+          },
+          {
+            "text": "赳赳一转身，碰倒了自己的小杯子。",
+            "start": 2.66145,
+            "end": 6.02523
+          }
+        ]
+      },
+      {
+        "zh": "哗啦，水洒了。“老师，水洒了！”赳赳停住小手。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/1f79c12e51524b7003745743099f2e4790934d11648251018367c1883fd17175.webp",
+          "bytes": 240524,
+          "sha256": "1f79c12e51524b7003745743099f2e4790934d11648251018367c1883fd17175",
+          "portrait": {
+            "url": "art/5233b7aed7388792909891c46e20f6a020a1805b4d446f11b23e4180b4fb73b5.webp",
+            "bytes": 235188,
+            "sha256": "5233b7aed7388792909891c46e20f6a020a1805b4d446f11b23e4180b4fb73b5"
+          }
+        },
+        "sentences": [
+          {
+            "text": "哗啦，水洒了。",
+            "start": 6.83845,
+            "end": 8.35399
+          },
+          {
+            "text": "“老师，水洒了！”",
+            "start": 9.05632,
+            "end": 10.75669
+          },
+          {
+            "text": "赳赳停住小手。",
+            "start": 11.45902,
+            "end": 12.64189
+          }
+        ]
+      },
+      {
+        "zh": "老师走过来：“我们拿抹布，一起擦。”豆豆说：“我帮你。”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/ae07bf5b61e84b8921efcda0f27ce35c0cd47aaeb2e5b31ad143a0de387bf227.webp",
+          "bytes": 243078,
+          "sha256": "ae07bf5b61e84b8921efcda0f27ce35c0cd47aaeb2e5b31ad143a0de387bf227",
+          "portrait": {
+            "url": "art/a89eb48866cc4eaa88c4cc8370e2d753edc08fe64e49702f41e74a4a19f63fc6.webp",
+            "bytes": 274306,
+            "sha256": "a89eb48866cc4eaa88c4cc8370e2d753edc08fe64e49702f41e74a4a19f63fc6"
+          }
+        },
+        "sentences": [
+          {
+            "text": "老师走过来：“我们拿抹布，一起擦。”",
+            "start": 13.82475,
+            "end": 16.96674
+          },
+          {
+            "text": "豆豆说：“我帮你。”",
+            "start": 17.70603,
+            "end": 19.70212
+          }
+        ]
+      },
+      {
+        "zh": "老师扶好杯子。赳赳拿黄抹布，豆豆拿蓝抹布。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/05dd3fd28ff9c65a4e1125db69f104fd09b79c82e20a2a475a33097bc86821bd.webp",
+          "bytes": 244158,
+          "sha256": "05dd3fd28ff9c65a4e1125db69f104fd09b79c82e20a2a475a33097bc86821bd",
+          "portrait": {
+            "url": "art/09137fd1518de47375be4adbbeab3f57f4b27b4c5cc33c30c40e020742024888.webp",
+            "bytes": 277856,
+            "sha256": "09137fd1518de47375be4adbbeab3f57f4b27b4c5cc33c30c40e020742024888"
+          }
+        },
+        "sentences": [
+          {
+            "text": "老师扶好杯子。",
+            "start": 20.36748,
+            "end": 21.43946
+          },
+          {
+            "text": "赳赳拿黄抹布，豆豆拿蓝抹布。",
+            "start": 21.92,
+            "end": 25.17288
+          }
+        ]
+      },
+      {
+        "zh": "赳赳按一按，慢慢擦。豆豆也擦一擦，桌上的水变少啦。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/59babce98c47509866fb88b397ebfafa57fb7ecc76c409c146bf07f6a0095ca2.webp",
+          "bytes": 236912,
+          "sha256": "59babce98c47509866fb88b397ebfafa57fb7ecc76c409c146bf07f6a0095ca2",
+          "portrait": {
+            "url": "art/19a953c34a74a4f9584424c202e8c60e8e66b9849c1761fcd6e8b93090e316ba.webp",
+            "bytes": 263564,
+            "sha256": "19a953c34a74a4f9584424c202e8c60e8e66b9849c1761fcd6e8b93090e316ba"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳按一按，慢慢擦。",
+            "start": 26.09699,
+            "end": 27.98219
+          },
+          {
+            "text": "豆豆也擦一擦，桌上的水变少啦。",
+            "start": 28.72148,
+            "end": 31.60471
+          }
+        ]
+      },
+      {
+        "zh": "还有一小片。赳赳指一指，豆豆再擦一遍。桌子干了！",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/51f6020eb58d7c9ab40151a529793f98949ce9607d83c38f74dd3795c865d2dd.webp",
+          "bytes": 230264,
+          "sha256": "51f6020eb58d7c9ab40151a529793f98949ce9607d83c38f74dd3795c865d2dd",
+          "portrait": {
+            "url": "art/79128984e58d2b123c04be4b50ef514396ef191f376e4fc44b237864a7890364.webp",
+            "bytes": 264820,
+            "sha256": "79128984e58d2b123c04be4b50ef514396ef191f376e4fc44b237864a7890364"
+          }
+        },
+        "sentences": [
+          {
+            "text": "还有一小片。",
+            "start": 32.23311,
+            "end": 33.00937
+          },
+          {
+            "text": "赳赳指一指，豆豆再擦一遍。",
+            "start": 33.48991,
+            "end": 36.22529
+          },
+          {
+            "text": "桌子干了！",
+            "start": 36.92761,
+            "end": 37.92566
+          }
+        ]
+      },
+      {
+        "zh": "老师帮他们洗好抹布。两块小抹布，并排挂起来。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/49a9574fd9f31aa76977a6ed900adf3027c2d6858d341ec573de990d786be58a.webp",
+          "bytes": 232706,
+          "sha256": "49a9574fd9f31aa76977a6ed900adf3027c2d6858d341ec573de990d786be58a",
+          "portrait": {
+            "url": "art/3b530268f0404cbea1b167bb082fa961553b8b65806bfa5c99f337e806b18a61.webp",
+            "bytes": 253948,
+            "sha256": "3b530268f0404cbea1b167bb082fa961553b8b65806bfa5c99f337e806b18a61"
+          }
+        },
+        "sentences": [
+          {
+            "text": "老师帮他们洗好抹布。",
+            "start": 38.81281,
+            "end": 40.32836
+          },
+          {
+            "text": "两块小抹布，并排挂起来。",
+            "start": 40.84586,
+            "end": 43.28552
+          }
+        ]
+      },
+      {
+        "zh": "赳赳和豆豆回来看：“干干净净啦！”水洒了，他们会一起擦。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/d271f4d88226df768aaafd708c159cf7a3385ccb944f2fb19a70878206e8dba4.webp",
+          "bytes": 231246,
+          "sha256": "d271f4d88226df768aaafd708c159cf7a3385ccb944f2fb19a70878206e8dba4",
+          "portrait": {
+            "url": "art/30ba97202162aa898c3feb0b42e3775f16dfb69c18a041a9aa12dc8112167790.webp",
+            "bytes": 245572,
+            "sha256": "30ba97202162aa898c3feb0b42e3775f16dfb69c18a041a9aa12dc8112167790"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳和豆豆回来看：“干干净净啦！”",
+            "start": 43.87696,
+            "end": 46.87109
+          },
+          {
+            "text": "水洒了，他们会一起擦。",
+            "start": 47.90609,
+            "end": 49.82825
+          }
+        ]
+      }
+    ],
+    "audio": {
+      "zh": [
+        {
+          "url": "audio/26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca.mp3",
+          "bytes": 799533,
+          "sha256": "26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca",
+          "page": 0,
+          "start": 0.0,
+          "end": 6.71845,
+          "text": "赳赳和豆豆坐着喝水。赳赳一转身，碰倒了自己的小杯子。",
+          "duration": 6.71845
+        },
+        {
+          "url": "audio/26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca.mp3",
+          "bytes": 799533,
+          "sha256": "26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca",
+          "page": 1,
+          "start": 6.71845,
+          "end": 13.70475,
+          "text": "哗啦，水洒了。“老师，水洒了！”赳赳停住小手。",
+          "duration": 6.986300000000001
+        },
+        {
+          "url": "audio/26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca.mp3",
+          "bytes": 799533,
+          "sha256": "26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca",
+          "page": 2,
+          "start": 13.70475,
+          "end": 20.24748,
+          "text": "老师走过来：“我们拿抹布，一起擦。”豆豆说：“我帮你。”",
+          "duration": 6.542729999999999
+        },
+        {
+          "url": "audio/26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca.mp3",
+          "bytes": 799533,
+          "sha256": "26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca",
+          "page": 3,
+          "start": 20.24748,
+          "end": 25.97699,
+          "text": "老师扶好杯子。赳赳拿黄抹布，豆豆拿蓝抹布。",
+          "duration": 5.729510000000001
+        },
+        {
+          "url": "audio/26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca.mp3",
+          "bytes": 799533,
+          "sha256": "26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca",
+          "page": 4,
+          "start": 25.97699,
+          "end": 32.113110000000006,
+          "text": "赳赳按一按，慢慢擦。豆豆也擦一擦，桌上的水变少啦。",
+          "duration": 6.136120000000005
+        },
+        {
+          "url": "audio/26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca.mp3",
+          "bytes": 799533,
+          "sha256": "26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca",
+          "page": 5,
+          "start": 32.113110000000006,
+          "end": 38.69281,
+          "text": "还有一小片。赳赳指一指，豆豆再擦一遍。桌子干了！",
+          "duration": 6.579699999999995
+        },
+        {
+          "url": "audio/26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca.mp3",
+          "bytes": 799533,
+          "sha256": "26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca",
+          "page": 6,
+          "start": 38.69281,
+          "end": 43.75696,
+          "text": "老师帮他们洗好抹布。两块小抹布，并排挂起来。",
+          "duration": 5.064149999999998
+        },
+        {
+          "url": "audio/26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca.mp3",
+          "bytes": 799533,
+          "sha256": "26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca",
+          "page": 7,
+          "start": 43.75696,
+          "end": 49.886125,
+          "text": "赳赳和豆豆回来看：“干干净净啦！”水洒了，他们会一起擦。",
+          "duration": 6.129165
+        }
+      ],
+      "en": []
+    },
+    "narration": {
+      "zh": {
+        "trackSha256": "26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca",
+        "duration": 49.886125,
+        "sampleRate": 24000,
+        "pages": [
+          {
+            "page": 0,
+            "start": 0.0,
+            "end": 6.71845,
+            "text": "赳赳和豆豆坐着喝水。赳赳一转身，碰倒了自己的小杯子。"
+          },
+          {
+            "page": 1,
+            "start": 6.71845,
+            "end": 13.70475,
+            "text": "哗啦，水洒了。“老师，水洒了！”赳赳停住小手。"
+          },
+          {
+            "page": 2,
+            "start": 13.70475,
+            "end": 20.24748,
+            "text": "老师走过来：“我们拿抹布，一起擦。”豆豆说：“我帮你。”"
+          },
+          {
+            "page": 3,
+            "start": 20.24748,
+            "end": 25.97699,
+            "text": "老师扶好杯子。赳赳拿黄抹布，豆豆拿蓝抹布。"
+          },
+          {
+            "page": 4,
+            "start": 25.97699,
+            "end": 32.113110000000006,
+            "text": "赳赳按一按，慢慢擦。豆豆也擦一擦，桌上的水变少啦。"
+          },
+          {
+            "page": 5,
+            "start": 32.113110000000006,
+            "end": 38.69281,
+            "text": "还有一小片。赳赳指一指，豆豆再擦一遍。桌子干了！"
+          },
+          {
+            "page": 6,
+            "start": 38.69281,
+            "end": 43.75696,
+            "text": "老师帮他们洗好抹布。两块小抹布，并排挂起来。"
+          },
+          {
+            "page": 7,
+            "start": 43.75696,
+            "end": 49.886125,
+            "text": "赳赳和豆豆回来看：“干干净净啦！”水洒了，他们会一起擦。"
+          }
+        ],
+        "timingMethod": "One full-book generation; final PCM text-forced sentence alignment, unchanged continuous playback source"
+      }
+    },
+    "track": {
+      "url": "audio/26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca.mp3",
+      "bytes": 799533,
+      "sha256": "26639d836d604bb4290defb4e38ec4c97a6bfc88752c3b9c9f3672972818cbca",
+      "duration": 49.886125,
+      "sampleRate": 24000
+    },
+    "voice": {
+      "id": "zh-child-clean",
+      "name": "清亮童声",
+      "synthetic": true,
+      "characterImpersonation": false,
+      "localOnly": true
+    },
+    "production": {
+      "wholeBookSingleGeneration": true,
+      "originalRecordings": 1,
+      "noSentenceSplicing": true,
+      "themeNumber": 13,
+      "cast": [
+        "jojo",
+        "teacher",
+        "doudou"
+      ]
+    },
+    "cover": {
+      "url": "covers/0d31135fc721a65082a9cdf237c91558628739d2646e62040d5eafea6ce18697.webp",
+      "bytes": 200068,
+      "sha256": "0d31135fc721a65082a9cdf237c91558628739d2646e62040d5eafea6ce18697"
+    },
+    "art": {
+      "url": "art/308b066d5fe704531fa65be138fa8b6ab019549d04467f89cb7f880f4e334318.webp",
+      "bytes": 250180,
+      "sha256": "308b066d5fe704531fa65be138fa8b6ab019549d04467f89cb7f880f4e334318",
+      "portrait": {
+        "url": "art/22eab7f4c04d7721711d95aa2ba9c59794e1ad3d39131f296c3938a844360351.webp",
+        "bytes": 279426,
+        "sha256": "22eab7f4c04d7721711d95aa2ba9c59794e1ad3d39131f296c3938a844360351"
+      }
+    }
+  },
+  {
+    "id": "jojo-screen",
+    "title": {
+      "zh": "看完这一集",
+      "en": ""
+    },
+    "kind": "habit",
+    "age": "3岁亲子共读",
+    "author": "本项目原创故事",
+    "source": "本项目原创稿",
+    "sourceWork": "原创习惯绘本（用户指定赳赳角色），非官方动画剧情",
+    "sourceTextSha256": "dc6fe91ad86f63a14b6311897d19d84259ee376347feaddd20ea370971383826",
+    "pages": [
+      {
+        "zh": "看动画前，爸爸和赳赳说好：“看完这一集，我们就关掉。”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/0d35e270b9a982819c429325ce2aed44017ed90a8aae7fa880767cc605668291.webp",
+          "bytes": 297318,
+          "sha256": "0d35e270b9a982819c429325ce2aed44017ed90a8aae7fa880767cc605668291",
+          "portrait": {
+            "url": "art/24911d147753eb5557f8a4aab5e5183e756302fde08e7c179cd7de0ce1f1f5a1.webp",
+            "bytes": 300876,
+            "sha256": "24911d147753eb5557f8a4aab5e5183e756302fde08e7c179cd7de0ce1f1f5a1"
+          }
+        },
+        "sentences": [
+          {
+            "text": "看动画前，爸爸和赳赳说好：“看完这一集，我们就关掉。”",
+            "start": 0,
+            "end": 5.58235
+          }
+        ]
+      },
+      {
+        "zh": "赳赳坐在爸爸身边，看小鸭游呀游。故事演完，片尾音乐响了。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/7d9cac4ef3a7bdf894537adfa3565aeff96786d7702c551e3c1461d25f4b3ecd.webp",
+          "bytes": 274972,
+          "sha256": "7d9cac4ef3a7bdf894537adfa3565aeff96786d7702c551e3c1461d25f4b3ecd",
+          "portrait": {
+            "url": "art/2fc1558255d732ef335211260f1345af1490fd69b92d88b6d6e6044fc016e55d.webp",
+            "bytes": 294978,
+            "sha256": "2fc1558255d732ef335211260f1345af1490fd69b92d88b6d6e6044fc016e55d"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳坐在爸爸身边，看小鸭游呀游。",
+            "start": 6.77857,
+            "end": 10.20772
+          },
+          {
+            "text": "故事演完，片尾音乐响了。",
+            "start": 10.88558,
+            "end": 13.47739
+          }
+        ]
+      },
+      {
+        "zh": "爸爸说：“这一集看完啦。”赳赳摇摇头：“还想看一集！”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/5235e63eb88a64bce7a0aca4b3a189f2fd581b29234b9628b475e7024cca6806.webp",
+          "bytes": 262284,
+          "sha256": "5235e63eb88a64bce7a0aca4b3a189f2fd581b29234b9628b475e7024cca6806",
+          "portrait": {
+            "url": "art/091b94fa03775c3762e22ff3b3f3b63f4fe93b4d7049514e19129647603fc481.webp",
+            "bytes": 310320,
+            "sha256": "091b94fa03775c3762e22ff3b3f3b63f4fe93b4d7049514e19129647603fc481"
+          }
+        },
+        "sentences": [
+          {
+            "text": "爸爸说：“这一集看完啦。”",
+            "start": 14.39449,
+            "end": 16.18881
+          },
+          {
+            "text": "赳赳摇摇头：“还想看一集！”",
+            "start": 16.86667,
+            "end": 19.4186
+          }
+        ]
+      },
+      {
+        "zh": "“你还想看，爸爸知道。今天先看到这里。”爸爸伸出手，抱抱他。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/38e33ea3da51fa802a8bef5d7cd7985de40583cf9fe2c013d021192feac10cd5.webp",
+          "bytes": 261618,
+          "sha256": "38e33ea3da51fa802a8bef5d7cd7985de40583cf9fe2c013d021192feac10cd5",
+          "portrait": {
+            "url": "art/fefced47e609efc9517d172954d622b7abb9bee74e0e998937bb0cfc77f01aae.webp",
+            "bytes": 305646,
+            "sha256": "fefced47e609efc9517d172954d622b7abb9bee74e0e998937bb0cfc77f01aae"
+          }
+        },
+        "sentences": [
+          {
+            "text": "“你还想看，爸爸知道。",
+            "start": 19.97683,
+            "end": 22.13003
+          },
+          {
+            "text": "今天先看到这里。”",
+            "start": 22.84776,
+            "end": 24.28322
+          },
+          {
+            "text": "爸爸伸出手，抱抱他。",
+            "start": 25.55918,
+            "end": 27.15414
+          }
+        ]
+      },
+      {
+        "zh": "赳赳抱了一会儿。他和爸爸一起按一按，屏幕黑下来了。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/144e040a18a9b5c73a6fec3157578a46e0a4058919809c7fcbd35f6969fabea2.webp",
+          "bytes": 275024,
+          "sha256": "144e040a18a9b5c73a6fec3157578a46e0a4058919809c7fcbd35f6969fabea2",
+          "portrait": {
+            "url": "art/e8d3f7de63da50e703ff8521c7c8d6e38d5aa21e5e244c79cb7c58cab216f4ee.webp",
+            "bytes": 287578,
+            "sha256": "e8d3f7de63da50e703ff8521c7c8d6e38d5aa21e5e244c79cb7c58cab216f4ee"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳抱了一会儿。",
+            "start": 27.79212,
+            "end": 29.34721
+          },
+          {
+            "text": "他和爸爸一起按一按，屏幕黑下来了。",
+            "start": 29.34721,
+            "end": 32.81624
+          }
+        ]
+      },
+      {
+        "zh": "“再见，小鸭。”赳赳挥挥手。爸爸把平板收到高高的架子上。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/68b1b275799f7e079b5ecf8a72b5149ee949d907a16089d6101acb3a449a557e.webp",
+          "bytes": 268694,
+          "sha256": "68b1b275799f7e079b5ecf8a72b5149ee949d907a16089d6101acb3a449a557e",
+          "portrait": {
+            "url": "art/dce0d0d94767bbcded0787d996d839884caa3251b4351387effbce5b57b8ed3d.webp",
+            "bytes": 304858,
+            "sha256": "dce0d0d94767bbcded0787d996d839884caa3251b4351387effbce5b57b8ed3d"
+          }
+        },
+        "sentences": [
+          {
+            "text": "“再见，小鸭。”",
+            "start": 34.0922,
+            "end": 34.41119
+          },
+          {
+            "text": "赳赳挥挥手。",
+            "start": 35.52766,
+            "end": 36.48464
+          },
+          {
+            "text": "爸爸把平板收到高高的架子上。",
+            "start": 37.32199,
+            "end": 39.87392
+          }
+        ]
+      },
+      {
+        "zh": "赳赳还有一点舍不得。爸爸坐在地毯上：“我陪你搭个小桥。”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/5291a0233726af2f878925ed01a4072df5ee0d693f0401e268bfa5669c46ed4b.webp",
+          "bytes": 300150,
+          "sha256": "5291a0233726af2f878925ed01a4072df5ee0d693f0401e268bfa5669c46ed4b",
+          "portrait": {
+            "url": "art/79738818cfaa57a4b8ebddc41f5a277fd75cd6fc1a8495aa49ea68670db956c7.webp",
+            "bytes": 343070,
+            "sha256": "79738818cfaa57a4b8ebddc41f5a277fd75cd6fc1a8495aa49ea68670db956c7"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳还有一点舍不得。",
+            "start": 40.75115,
+            "end": 42.18661
+          },
+          {
+            "text": "爸爸坐在地毯上：“我陪你搭个小桥。”",
+            "start": 42.54547,
+            "end": 45.73539
+          }
+        ]
+      },
+      {
+        "zh": "一块，两块，小桥搭好了。赳赳把小车推过桥：“嘀嘀，我来啦！”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/918c96b0f3617c73cf9781af61fd331073d9de0ca73ccd498237471a7d2741b7.webp",
+          "bytes": 293862,
+          "sha256": "918c96b0f3617c73cf9781af61fd331073d9de0ca73ccd498237471a7d2741b7",
+          "portrait": {
+            "url": "art/08108d8bb74c00c4c52351a6c9a91b8991b03a05fb2edca41529af59f968a632.webp",
+            "bytes": 319484,
+            "sha256": "08108d8bb74c00c4c52351a6c9a91b8991b03a05fb2edca41529af59f968a632"
+          }
+        },
+        "sentences": [
+          {
+            "text": "一块，两块，小桥搭好了。",
+            "start": 46.85186,
+            "end": 49.72278
+          },
+          {
+            "text": "赳赳把小车推过桥：“嘀嘀，我来啦！”",
+            "start": 50.32089,
+            "end": 53.78992
+          }
+        ]
+      }
+    ],
+    "audio": {
+      "zh": [
+        {
+          "url": "audio/34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1.mp3",
+          "bytes": 862893,
+          "sha256": "34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1",
+          "page": 0,
+          "start": 0.0,
+          "end": 6.65857,
+          "text": "看动画前，爸爸和赳赳说好：“看完这一集，我们就关掉。”",
+          "duration": 6.65857
+        },
+        {
+          "url": "audio/34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1.mp3",
+          "bytes": 862893,
+          "sha256": "34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1",
+          "page": 1,
+          "start": 6.65857,
+          "end": 14.27449,
+          "text": "赳赳坐在爸爸身边，看小鸭游呀游。故事演完，片尾音乐响了。",
+          "duration": 7.61592
+        },
+        {
+          "url": "audio/34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1.mp3",
+          "bytes": 862893,
+          "sha256": "34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1",
+          "page": 2,
+          "start": 14.27449,
+          "end": 19.85683,
+          "text": "爸爸说：“这一集看完啦。”赳赳摇摇头：“还想看一集！”",
+          "duration": 5.5823399999999985
+        },
+        {
+          "url": "audio/34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1.mp3",
+          "bytes": 862893,
+          "sha256": "34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1",
+          "page": 3,
+          "start": 19.85683,
+          "end": 27.67212,
+          "text": "“你还想看，爸爸知道。今天先看到这里。”爸爸伸出手，抱抱他。",
+          "duration": 7.815290000000001
+        },
+        {
+          "url": "audio/34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1.mp3",
+          "bytes": 862893,
+          "sha256": "34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1",
+          "page": 4,
+          "start": 27.67212,
+          "end": 33.9722,
+          "text": "赳赳抱了一会儿。他和爸爸一起按一按，屏幕黑下来了。",
+          "duration": 6.300080000000001
+        },
+        {
+          "url": "audio/34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1.mp3",
+          "bytes": 862893,
+          "sha256": "34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1",
+          "page": 5,
+          "start": 33.9722,
+          "end": 40.631150000000005,
+          "text": "“再见，小鸭。”赳赳挥挥手。爸爸把平板收到高高的架子上。",
+          "duration": 6.658950000000004
+        },
+        {
+          "url": "audio/34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1.mp3",
+          "bytes": 862893,
+          "sha256": "34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1",
+          "page": 6,
+          "start": 40.631150000000005,
+          "end": 46.731860000000005,
+          "text": "赳赳还有一点舍不得。爸爸坐在地毯上：“我陪你搭个小桥。”",
+          "duration": 6.100709999999999
+        },
+        {
+          "url": "audio/34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1.mp3",
+          "bytes": 862893,
+          "sha256": "34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1",
+          "page": 7,
+          "start": 46.731860000000005,
+          "end": 53.8435,
+          "text": "一块，两块，小桥搭好了。赳赳把小车推过桥：“嘀嘀，我来啦！”",
+          "duration": 7.111639999999994
+        }
+      ],
+      "en": []
+    },
+    "narration": {
+      "zh": {
+        "trackSha256": "34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1",
+        "duration": 53.8435,
+        "sampleRate": 24000,
+        "pages": [
+          {
+            "page": 0,
+            "start": 0.0,
+            "end": 6.65857,
+            "text": "看动画前，爸爸和赳赳说好：“看完这一集，我们就关掉。”"
+          },
+          {
+            "page": 1,
+            "start": 6.65857,
+            "end": 14.27449,
+            "text": "赳赳坐在爸爸身边，看小鸭游呀游。故事演完，片尾音乐响了。"
+          },
+          {
+            "page": 2,
+            "start": 14.27449,
+            "end": 19.85683,
+            "text": "爸爸说：“这一集看完啦。”赳赳摇摇头：“还想看一集！”"
+          },
+          {
+            "page": 3,
+            "start": 19.85683,
+            "end": 27.67212,
+            "text": "“你还想看，爸爸知道。今天先看到这里。”爸爸伸出手，抱抱他。"
+          },
+          {
+            "page": 4,
+            "start": 27.67212,
+            "end": 33.9722,
+            "text": "赳赳抱了一会儿。他和爸爸一起按一按，屏幕黑下来了。"
+          },
+          {
+            "page": 5,
+            "start": 33.9722,
+            "end": 40.631150000000005,
+            "text": "“再见，小鸭。”赳赳挥挥手。爸爸把平板收到高高的架子上。"
+          },
+          {
+            "page": 6,
+            "start": 40.631150000000005,
+            "end": 46.731860000000005,
+            "text": "赳赳还有一点舍不得。爸爸坐在地毯上：“我陪你搭个小桥。”"
+          },
+          {
+            "page": 7,
+            "start": 46.731860000000005,
+            "end": 53.8435,
+            "text": "一块，两块，小桥搭好了。赳赳把小车推过桥：“嘀嘀，我来啦！”"
+          }
+        ],
+        "timingMethod": "One full-book generation; final PCM text-forced sentence alignment, unchanged continuous playback source"
+      }
+    },
+    "track": {
+      "url": "audio/34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1.mp3",
+      "bytes": 862893,
+      "sha256": "34752d90bf28e2a650ca84786671b0e44db08133a6d9b332904d9d6e4d87ebd1",
+      "duration": 53.8435,
+      "sampleRate": 24000
+    },
+    "voice": {
+      "id": "zh-child-clean",
+      "name": "清亮童声",
+      "synthetic": true,
+      "characterImpersonation": false,
+      "localOnly": true
+    },
+    "production": {
+      "wholeBookSingleGeneration": true,
+      "originalRecordings": 1,
+      "noSentenceSplicing": true,
+      "themeNumber": 15,
+      "cast": [
+        "jojo",
+        "father"
+      ]
+    },
+    "cover": {
+      "url": "covers/28e0e7d4fdf56db757ebe3675ae82420561c6a20fd91abcd433e8fd890f02d1a.webp",
+      "bytes": 235854,
+      "sha256": "28e0e7d4fdf56db757ebe3675ae82420561c6a20fd91abcd433e8fd890f02d1a"
+    },
+    "art": {
+      "url": "art/0d35e270b9a982819c429325ce2aed44017ed90a8aae7fa880767cc605668291.webp",
+      "bytes": 297318,
+      "sha256": "0d35e270b9a982819c429325ce2aed44017ed90a8aae7fa880767cc605668291",
+      "portrait": {
+        "url": "art/24911d147753eb5557f8a4aab5e5183e756302fde08e7c179cd7de0ce1f1f5a1.webp",
+        "bytes": 300876,
+        "sha256": "24911d147753eb5557f8a4aab5e5183e756302fde08e7c179cd7de0ce1f1f5a1"
+      }
+    }
+  },
+  {
+    "id": "jojo-nap",
+    "title": {
+      "zh": "小脚歇一歇",
+      "en": ""
+    },
+    "kind": "habit",
+    "age": "3岁亲子共读",
+    "author": "本项目原创故事",
+    "source": "本项目原创稿",
+    "sourceWork": "原创习惯绘本（用户指定赳赳角色），非官方动画剧情",
+    "sourceTextSha256": "a738b8f1443ffa98aa46ac7270c578fd11dfc705d55feba741a651890fc6b9b5",
+    "pages": [
+      {
+        "zh": "午饭后，赳赳还在蹦：“我是小兔子！”小狗跟着摇尾巴。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/da41b02cf84519e08afcec896be99ff879f7e152781d5688c8f373450bd7c2f3.webp",
+          "bytes": 309740,
+          "sha256": "da41b02cf84519e08afcec896be99ff879f7e152781d5688c8f373450bd7c2f3",
+          "portrait": {
+            "url": "art/f3c74c5cdbf36fa29b8f2719f5db1218ba246658a7adfbe4de60080738eb6709.webp",
+            "bytes": 321320,
+            "sha256": "f3c74c5cdbf36fa29b8f2719f5db1218ba246658a7adfbe4de60080738eb6709"
+          }
+        },
+        "sentences": [
+          {
+            "text": "午饭后，赳赳还在蹦：“我是小兔子！”",
+            "start": 0,
+            "end": 4.54461
+          },
+          {
+            "text": "小狗跟着摇尾巴。",
+            "start": 5.29579,
+            "end": 6.72302
+          }
+        ]
+      },
+      {
+        "zh": "小狗打个哈欠，趴回软垫上。赳赳凑过去：“你不玩了吗？”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/357dbbeb46c0d325f602ace8dcc19078cecdaa40340614514db89ad3759f1fcd.webp",
+          "bytes": 312574,
+          "sha256": "357dbbeb46c0d325f602ace8dcc19078cecdaa40340614514db89ad3759f1fcd",
+          "portrait": {
+            "url": "art/c1bff0fdf7337705ec9b8751af85ae0bc11355b1f745077bf0eb61a5bdb3557b.webp",
+            "bytes": 301466,
+            "sha256": "c1bff0fdf7337705ec9b8751af85ae0bc11355b1f745077bf0eb61a5bdb3557b"
+          }
+        },
+        "sentences": [
+          {
+            "text": "小狗打个哈欠，趴回软垫上。",
+            "start": 8.03758,
+            "end": 10.40378
+          },
+          {
+            "text": "赳赳凑过去：“你不玩了吗？”",
+            "start": 10.92961,
+            "end": 13.25825
+          }
+        ]
+      },
+      {
+        "zh": "妈妈蹲下来：“小狗要歇一歇。你的小脚也歇会儿吧。”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/3c28084f6376f355571e1562a1179b6e7e74b3721a62923d2dc88852efd81a21.webp",
+          "bytes": 288716,
+          "sha256": "3c28084f6376f355571e1562a1179b6e7e74b3721a62923d2dc88852efd81a21",
+          "portrait": {
+            "url": "art/0f26ea0303d646d8cbc00aec7eb4698f07bc4691ff896bd7f30deb486a4559cd.webp",
+            "bytes": 312722,
+            "sha256": "0f26ea0303d646d8cbc00aec7eb4698f07bc4691ff896bd7f30deb486a4559cd"
+          }
+        },
+        "sentences": [
+          {
+            "text": "妈妈蹲下来：“小狗要歇一歇。",
+            "start": 13.89675,
+            "end": 16.37563
+          },
+          {
+            "text": "你的小脚也歇会儿吧。”",
+            "start": 17.08925,
+            "end": 18.96719
+          }
+        ]
+      },
+      {
+        "zh": "赳赳走到床边，脱下小鞋。妈妈把窗帘拉上一半。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/2d73f50322d09abc452045a716f3a63a77e54650cd227714cb377bb6083f4950.webp",
+          "bytes": 249668,
+          "sha256": "2d73f50322d09abc452045a716f3a63a77e54650cd227714cb377bb6083f4950",
+          "portrait": {
+            "url": "art/872fe1274486f1208a89e3a445e573cece984bcca0a7c0881606157ca49b8b39.webp",
+            "bytes": 304806,
+            "sha256": "872fe1274486f1208a89e3a445e573cece984bcca0a7c0881606157ca49b8b39"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳走到床边，脱下小鞋。",
+            "start": 19.6808,
+            "end": 21.85921
+          },
+          {
+            "text": "妈妈把窗帘拉上一半。",
+            "start": 22.57283,
+            "end": 24.41321
+          }
+        ]
+      },
+      {
+        "zh": "赳赳抱着小兔躺下来。小脚不跳了，小手也歇一歇。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/5da1d1b72ac8c3b976373a182f373e6d4efaafca4af10c208953ba272ca35294.webp",
+          "bytes": 300730,
+          "sha256": "5da1d1b72ac8c3b976373a182f373e6d4efaafca4af10c208953ba272ca35294",
+          "portrait": {
+            "url": "art/7a73d9e1d13a0410097bf78591e25edeb15fa6f734c5f6ed5da6ca6c96526b51.webp",
+            "bytes": 321370,
+            "sha256": "7a73d9e1d13a0410097bf78591e25edeb15fa6f734c5f6ed5da6ca6c96526b51"
+          }
+        },
+        "sentences": [
+          {
+            "text": "赳赳抱着小兔躺下来。",
+            "start": 25.20194,
+            "end": 26.96721
+          },
+          {
+            "text": "小脚不跳了，小手也歇一歇。",
+            "start": 27.49303,
+            "end": 30.46017
+          }
+        ]
+      },
+      {
+        "zh": "妈妈轻轻讲故事。小狗趴在自己的垫子上，安安静静。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/c58f6e0df8b45320c3cdf34675d1614f2e7beb62ce0cdd80119797d1fcbbd6a7.webp",
+          "bytes": 292298,
+          "sha256": "c58f6e0df8b45320c3cdf34675d1614f2e7beb62ce0cdd80119797d1fcbbd6a7",
+          "portrait": {
+            "url": "art/56c107d2044733bc6334347ea8ecc0ebc9aeead2f1c7c01aca5c42e590c7b585.webp",
+            "bytes": 323546,
+            "sha256": "56c107d2044733bc6334347ea8ecc0ebc9aeead2f1c7c01aca5c42e590c7b585"
+          }
+        },
+        "sentences": [
+          {
+            "text": "妈妈轻轻讲故事。",
+            "start": 32.11276,
+            "end": 33.46488
+          },
+          {
+            "text": "小狗趴在自己的垫子上，安安静静。",
+            "start": 33.9907,
+            "end": 37.48367
+          }
+        ]
+      },
+      {
+        "zh": "故事讲完了。妈妈握握小手：“睡不着，也可以躺一会儿。”",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/9258e01bdc7581d7d19477752654840bbae86d1a54b097df3b02e19a7832ca3a.webp",
+          "bytes": 290382,
+          "sha256": "9258e01bdc7581d7d19477752654840bbae86d1a54b097df3b02e19a7832ca3a",
+          "portrait": {
+            "url": "art/c40490cb71978c04b59aa52cea45c06dbe6edee18da54fd13c44175be39dca63.webp",
+            "bytes": 319966,
+            "sha256": "c40490cb71978c04b59aa52cea45c06dbe6edee18da54fd13c44175be39dca63"
+          }
+        },
+        "sentences": [
+          {
+            "text": "故事讲完了。",
+            "start": 38.12217,
+            "end": 38.72311
+          },
+          {
+            "text": "妈妈握握小手：“睡不着，也可以躺一会儿。”",
+            "start": 39.51184,
+            "end": 43.94378
+          }
+        ]
+      },
+      {
+        "zh": "小狗歇着，赳赳也歇着。小兔在怀里，妈妈就在身边。",
+        "en": "",
+        "cell": 0,
+        "illustration": {
+          "url": "art/24c47052eecdf8cfff82f9a640e1272ffbb973cc95a4ac06c68709da62db9c71.webp",
+          "bytes": 247162,
+          "sha256": "24c47052eecdf8cfff82f9a640e1272ffbb973cc95a4ac06c68709da62db9c71",
+          "portrait": {
+            "url": "art/7f743797198d561a3fe48a83f83720fb8d1305b85c48491000ff0756ab2b2c90.webp",
+            "bytes": 314540,
+            "sha256": "7f743797198d561a3fe48a83f83720fb8d1305b85c48491000ff0756ab2b2c90"
+          }
+        },
+        "sentences": [
+          {
+            "text": "小狗歇着，赳赳也歇着。",
+            "start": 45.22078,
+            "end": 47.32407
+          },
+          {
+            "text": "小兔在怀里，妈妈就在身边。",
+            "start": 47.92501,
+            "end": 50.6668
+          }
+        ]
+      }
+    ],
+    "audio": {
+      "zh": [
+        {
+          "url": "audio/d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955.mp3",
+          "bytes": 812589,
+          "sha256": "d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955",
+          "page": 0,
+          "start": 0.0,
+          "end": 7.91758,
+          "text": "午饭后，赳赳还在蹦：“我是小兔子！”小狗跟着摇尾巴。",
+          "duration": 7.91758
+        },
+        {
+          "url": "audio/d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955.mp3",
+          "bytes": 812589,
+          "sha256": "d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955",
+          "page": 1,
+          "start": 7.91758,
+          "end": 13.776750000000002,
+          "text": "小狗打个哈欠，趴回软垫上。赳赳凑过去：“你不玩了吗？”",
+          "duration": 5.8591700000000015
+        },
+        {
+          "url": "audio/d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955.mp3",
+          "bytes": 812589,
+          "sha256": "d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955",
+          "page": 2,
+          "start": 13.776750000000002,
+          "end": 19.5608,
+          "text": "妈妈蹲下来：“小狗要歇一歇。你的小脚也歇会儿吧。”",
+          "duration": 5.784049999999999
+        },
+        {
+          "url": "audio/d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955.mp3",
+          "bytes": 812589,
+          "sha256": "d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955",
+          "page": 3,
+          "start": 19.5608,
+          "end": 25.08194,
+          "text": "赳赳走到床边，脱下小鞋。妈妈把窗帘拉上一半。",
+          "duration": 5.521139999999999
+        },
+        {
+          "url": "audio/d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955.mp3",
+          "bytes": 812589,
+          "sha256": "d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955",
+          "page": 4,
+          "start": 25.08194,
+          "end": 31.99276,
+          "text": "赳赳抱着小兔躺下来。小脚不跳了，小手也歇一歇。",
+          "duration": 6.910820000000001
+        },
+        {
+          "url": "audio/d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955.mp3",
+          "bytes": 812589,
+          "sha256": "d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955",
+          "page": 5,
+          "start": 31.99276,
+          "end": 38.00217,
+          "text": "妈妈轻轻讲故事。小狗趴在自己的垫子上，安安静静。",
+          "duration": 6.009409999999999
+        },
+        {
+          "url": "audio/d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955.mp3",
+          "bytes": 812589,
+          "sha256": "d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955",
+          "page": 6,
+          "start": 38.00217,
+          "end": 45.10078,
+          "text": "故事讲完了。妈妈握握小手：“睡不着，也可以躺一会儿。”",
+          "duration": 7.098610000000001
+        },
+        {
+          "url": "audio/d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955.mp3",
+          "bytes": 812589,
+          "sha256": "d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955",
+          "page": 7,
+          "start": 45.10078,
+          "end": 50.69895833333333,
+          "text": "小狗歇着，赳赳也歇着。小兔在怀里，妈妈就在身边。",
+          "duration": 5.59817833333333
+        }
+      ],
+      "en": []
+    },
+    "narration": {
+      "zh": {
+        "trackSha256": "d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955",
+        "duration": 50.69895833333333,
+        "sampleRate": 24000,
+        "pages": [
+          {
+            "page": 0,
+            "start": 0.0,
+            "end": 7.91758,
+            "text": "午饭后，赳赳还在蹦：“我是小兔子！”小狗跟着摇尾巴。"
+          },
+          {
+            "page": 1,
+            "start": 7.91758,
+            "end": 13.776750000000002,
+            "text": "小狗打个哈欠，趴回软垫上。赳赳凑过去：“你不玩了吗？”"
+          },
+          {
+            "page": 2,
+            "start": 13.776750000000002,
+            "end": 19.5608,
+            "text": "妈妈蹲下来：“小狗要歇一歇。你的小脚也歇会儿吧。”"
+          },
+          {
+            "page": 3,
+            "start": 19.5608,
+            "end": 25.08194,
+            "text": "赳赳走到床边，脱下小鞋。妈妈把窗帘拉上一半。"
+          },
+          {
+            "page": 4,
+            "start": 25.08194,
+            "end": 31.99276,
+            "text": "赳赳抱着小兔躺下来。小脚不跳了，小手也歇一歇。"
+          },
+          {
+            "page": 5,
+            "start": 31.99276,
+            "end": 38.00217,
+            "text": "妈妈轻轻讲故事。小狗趴在自己的垫子上，安安静静。"
+          },
+          {
+            "page": 6,
+            "start": 38.00217,
+            "end": 45.10078,
+            "text": "故事讲完了。妈妈握握小手：“睡不着，也可以躺一会儿。”"
+          },
+          {
+            "page": 7,
+            "start": 45.10078,
+            "end": 50.69895833333333,
+            "text": "小狗歇着，赳赳也歇着。小兔在怀里，妈妈就在身边。"
+          }
+        ],
+        "timingMethod": "One full-book generation; final PCM text-forced sentence alignment, unchanged continuous playback source"
+      }
+    },
+    "track": {
+      "url": "audio/d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955.mp3",
+      "bytes": 812589,
+      "sha256": "d15fc1ab19b5cc0688d3c54ad294760d488ccb38294897c532734b2a90c2b955",
+      "duration": 50.69895833333333,
+      "sampleRate": 24000
+    },
+    "voice": {
+      "id": "zh-child-clean",
+      "name": "清亮童声",
+      "synthetic": true,
+      "characterImpersonation": false,
+      "localOnly": true
+    },
+    "production": {
+      "wholeBookSingleGeneration": true,
+      "originalRecordings": 1,
+      "noSentenceSplicing": true,
+      "themeNumber": 16,
+      "cast": [
+        "jojo",
+        "mother",
+        "dog"
+      ]
+    },
+    "cover": {
+      "url": "covers/a0854f1d0d34ad349d267d737cff51c8d125a5e08789d80490503b45d24328fa.webp",
+      "bytes": 240644,
+      "sha256": "a0854f1d0d34ad349d267d737cff51c8d125a5e08789d80490503b45d24328fa"
+    },
+    "art": {
+      "url": "art/da41b02cf84519e08afcec896be99ff879f7e152781d5688c8f373450bd7c2f3.webp",
+      "bytes": 309740,
+      "sha256": "da41b02cf84519e08afcec896be99ff879f7e152781d5688c8f373450bd7c2f3",
+      "portrait": {
+        "url": "art/f3c74c5cdbf36fa29b8f2719f5db1218ba246658a7adfbe4de60080738eb6709.webp",
+        "bytes": 321320,
+        "sha256": "f3c74c5cdbf36fa29b8f2719f5db1218ba246658a7adfbe4de60080738eb6709"
+      }
+    }
+  },
+  {
     "id": "jojo-garage",
     "title": {
       "zh": "最后一辆小汽车",
