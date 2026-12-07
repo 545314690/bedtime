@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.1.1",
-  "sourceCommit": "d77645be16e0e73c8259716fffacd3cd192ec9c8",
+  "version": "1.1.2",
+  "sourceCommit": "de5ea1a6fadf49e63717d4726a263e078f38f0de",
   "excludedControlFiles": [
     ".nojekyll"
   ],
@@ -1412,6 +1412,16 @@
       "sha256": "ffa23d5beade224bc1a712fa1fbfd620c01e614e9413ec6ca0bf649d4a5ee637"
     },
     {
+      "path": "assets/App-Bc36aM36.css",
+      "bytes": 96,
+      "sha256": "adf1d3b5e92094fe0700e5196b6e842e28ec079f5cfb72f30cdca3fa728f0ff1"
+    },
+    {
+      "path": "assets/App-Bhq_J8pj.js",
+      "bytes": 41130,
+      "sha256": "e10ef400bf97dace4c2c8061704e4f69cf1569696c063944cf490890796b2d48"
+    },
+    {
       "path": "assets/favicon-C5SpoMqy.svg",
       "bytes": 245,
       "sha256": "ce24847c3ae341553fc6b4fd1fc0adf1899b35b693a1147ef2a64e4476a9429b"
@@ -1422,14 +1432,14 @@
       "sha256": "abbf966ccd901e1ff323c7ad6c43cd2e725400adb6b60839aca5066c9ce5544a"
     },
     {
-      "path": "assets/index-BZ4CAHw1.js",
-      "bytes": 103191,
-      "sha256": "2797e3145f3fd874f1a30f7de7384bf3708ecdde9665a3bd0150264097c616a3"
+      "path": "assets/index-3E4hUXtx.js",
+      "bytes": 66216,
+      "sha256": "1ba35111f2f6f529cc928c83e6f5bc7ebc8697c136a5f83530fe726e8f41474b"
     },
     {
-      "path": "assets/index-QLIVJH33.css",
-      "bytes": 134863,
-      "sha256": "04f7fbffd6ceeddf20a945bfca1c1ec75d10a5f5ba132184f41199c9da4616d1"
+      "path": "assets/index-B3D1vYuj.css",
+      "bytes": 136282,
+      "sha256": "8b2bb747e3cf258e27a2a5dd7e4aa8f6f64a43229ed316696aa5f06798b92f1b"
     },
     {
       "path": "assets/ivory-paper-DG8vY2Xl.webp",
@@ -1442,14 +1452,14 @@
       "sha256": "7f10616d6c33bdebfe3c17780ea02eead7769015bcbab325df45d33a2c2b602d"
     },
     {
-      "path": "assets/miniapp-sqlite.worker-Dklselkn.js",
-      "bytes": 220200,
-      "sha256": "fd37045bc2d1e67d9c31874eb2a5174cc735fa6c05444892f3bd73f9c93ad212"
+      "path": "assets/miniapp-sqlite.worker-Coyb6YAd.js",
+      "bytes": 225225,
+      "sha256": "eb73bf17af9db4a298d0925ab4816f67b7e2fb81bf181e267e34d951093ee7d1"
     },
     {
-      "path": "assets/miniapp-user-sqlite.worker-Cab0L7Lz.js",
-      "bytes": 221261,
-      "sha256": "997047f33717c9258526492231533833787f59c0aeea73dfbcd8a531385f174a"
+      "path": "assets/miniapp-user-sqlite.worker-Cpkp0WyE.js",
+      "bytes": 226329,
+      "sha256": "bf683feca51237c5d07b7fbc1f099a6a61ff1e3727b66411cfc2965f8ea61121"
     },
     {
       "path": "assets/noto-sc-000-DuJTpTg_.woff2",
@@ -1962,9 +1972,9 @@
       "sha256": "02c38ed7f2d41d2b57ee02241d7f8a09059e1ded16749013f2412137614aa459"
     },
     {
-      "path": "assets/sqlite3-worker1-UYlf-j3O.js",
-      "bytes": 215992,
-      "sha256": "df3396fd53e9b82a8e7e9e9a38d1a2e703a46b5e19fab7f7affea9c86a686884"
+      "path": "assets/sqlite3-worker1-Z3vFWr2A.js",
+      "bytes": 220998,
+      "sha256": "361d736f880d4a3bdb6272e605d0c4827267a1afeecdd0b799ea210a407eefaf"
     },
     {
       "path": "assets/storybook-endpaper-BbUbrm01.webp",
@@ -2214,7 +2224,7 @@
     {
       "path": "index.html",
       "bytes": 575,
-      "sha256": "63a3215a523f4cbac8c7332577450652a04ec3bdacd8b3e927bf863000108ecf"
+      "sha256": "8af3aea6f9d2db786ccca04b1f6e090955a87edbd93d30ca99c7edbf4e207cb7"
     },
     {
       "path": "licenses/noto-sans-sc-OFL.txt",
@@ -2234,7 +2244,7 @@
     {
       "path": "release.json",
       "bytes": 323,
-      "sha256": "7ead5b2cc0f51ee370994d4425a93ae15a97286296f96ecf30e5ab5f1658e4af"
+      "sha256": "8c93606c338b663336c657e44e1c07872aa0bd23bcbc846a516a623d0ed96a6b"
     },
     {
       "path": "stories.sqlite",
@@ -2243,8 +2253,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 14749,
-      "sha256": "a2b905ee713f0735a8686ef0437ecfb20c9e4de1c4b93ed86a92aa407e17a183"
+      "bytes": 14800,
+      "sha256": "efab386ba1454c6ed0fa9eeaea0dea8898f430c3e297fd0c2537abc79256a9df"
     }
   ]
 }
